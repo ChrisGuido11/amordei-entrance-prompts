@@ -1,0 +1,44 @@
+# St. Charles Lwanga — Feast: June 3
+
+**Feast:** June 3  
+**Sign:** A clay bowl of clear baptismal water standing on the courtyard earth.  
+**Entrance mechanic:** He walks in across the courtyard on his own feet, unhurried, and kneels at the bowl with his hands resting open beside it.  
+**Grounding:** catalog bio: he protected the young pages from the king's abuse and led them to baptism; the bowl is the water of that recorded baptism
+
+## THE LAWS — RE-READ BEFORE THIS SAINT, EVERY TIME, NO EXCEPTIONS
+
+These laws govern every entrance film in this set. They are part of this prompt, not background reading: read them again at the start of this saint, before generating his plate or his film, every time.
+
+1. **THE ENTRANCE HAS TO HAVE DRAMA.** Darkness first, the sign alone in the light for a long held beat, the light building, then the saint. A technically clean film without that build is a fail.
+2. **THE RECIPE.** (a) The sign stands alone and PERFORMS REAL EVENTS IN SEQUENCE — events plural, each landing with consequence, tension rising across the sequence. A sign that merely sits lit, or brightens on a dimmer, is not performing. (b) The saint is REVEALED AT THE PEAK, already in relation to the sign — holding it, gathering it, standing in its light as its consequence. The entrance rides the sign's climax; the saint never walks into a room where the event already happened, and never interrupts the sign's sequence early. (c) THE SETTLE STAYS ALIVE: the saint's eyes, breath and small true motions continue, and the sign keeps its own small living motion. A frozen-photograph settle FAILS, however clean its counts. (d) Light comes FROM the sign's events, in steps, never a smooth dimmer ramp; each event kindles or strikes its own step, and the climax is the sequence's own eruption, golden and sign-born.
+3. **THE LIGHT ARC.** Drama is a stored gap, released: a held level well below a sudden, sourced, golden surge. The light never peaks before the saint appears and never sags across the settle. The held beat must be alive inside the sign itself, not a still object plus a rising glow. The sign must be BIG in the frame: stage the sign, not the room.
+4. **EVERY ENTRANCE HAS ITS OWN MECHANIC**, drawn from the saint's own story, named in his prompt below. No two feasts in a row share a mechanic. The old descent staging (the sign comes down from the sky, the saint walks in, takes it, settles) is retired as the default and is not used unless his prompt names it as his own.
+5. **ONE SIGN, EXACT COUNTS.** There is exactly one sign, the same sign, in every frame it occupies: it never doubles, never divides, never vanishes, never floats unsupported. Where the sign is countable, its count is exact at EVERY beat, not only at the settle. Objects never travel airborne: they move low along the surfaces of the scene, or they are already in their place and are found there.
+6. **NO MOTE FIELDS.** Added bright specks drifting in dark zones read as falling embers and are banned. Particles may exist only if they are born from the sign itself, coloured like the sign, and confined to the lit zones.
+7. **GLOW ONLY AT HIS TOUCH.** The sign's surface may warm and glow where the saint's hand touches it, then ease back to still. No rays, no beams, no shafts of light added in the air, and no beaming halo: a halo, where his prompt gives him one, is a thin, plain, still gold ring with nothing on it.
+8. **THE SAINT WALKS IN PHYSICALLY**, on his own feet, out of the scene's own dark edge, doorway or path. He never materializes, never fades in, never appears like a ghost.
+9. **ONE CONTINUOUS GENERATION, ONE LOCKED COMPOSITION.** The camera never moves, never zooms, never drifts; the framing of the final frame is identical to the framing of the plate.
+10. **THE SETTLED LOOP.** In the loop that follows the entrance, the figure is frozen solid, including his hair; only the environment moves, and its motion is sourced from the sign (the sign's own glow breathing, its light moving on the figure), masked to the scene's real light geography, softly feathered — never a rectangular overlay. Particles move one way only; no palindrome motion.
+11. **FORMAT.** One continuous ten-second film, vertical 786×1704 (9:16), SILENT. No text, no letters, no words, no inscriptions anywhere in the plate or the film.
+12. **EYES AND FACE.** The saint's eyes are open in every frame in which he appears, and open in the final frame. On saints known from photographs or famous images, face fidelity outranks any glow win.
+13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
+14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
+15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+## PLATE PROMPT
+
+Painterly devotional oil painting, a still image, vertical 9:16. An empty courtyard of the Ugandan royal court at night, packed earth, the king's hall a dark shape behind, everything silent before dawn. In the frame stands the sign: a clay bowl of clear baptismal water standing on the courtyard earth — the sign of St. Charles Lwanga. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
+
+## ANIMATION PROMPT
+
+Image-to-video. One continuous ten-second film, silent, vertical 9:16 (786×1704), generated from the plate above. The composition is FIXED and LOCKED for the whole film: the camera never moves, zooms or pans. The scene is exactly the plate's scene: An empty courtyard of the Ugandan royal court at night, packed earth, the king's hall a dark shape behind, everything silent before dawn.
+
+THE RECIPE, IN ORDER.
+
+(1) DARKNESS FIRST — THE SIGN ALONE, PERFORMING. The film opens on the plate's darkness. A clay bowl of clear baptismal water standing on the courtyard earth stands alone, the only lit thing in the frame and BIG in the frame, for a long held beat — and the held beat is ALIVE, because the sign performs real events in sequence, each landing with consequence. FIRST: a single drop falls into the bowl in the darkness and the ripple catches the first light, one bright ring in the black. THEN: the rings widen step by step to the bowl's rim, each ring brighter, until the whole water surface is moving light. THEN: the water stills into a clear, glowing surface, and its light spills over the rim onto the courtyard earth, baptism ready in the dark before anyone comes. The light in the scene grows FROM these events, in steps, never a smooth dimmer ramp, and it never peaks before the saint enters.
+
+(2) THE SAINT REVEALED AT THE PEAK. At the moment the sign's light reaches its height, St. Charles Lwanga walks in — he walks in across the courtyard on his own feet, unhurried, and kneels at the bowl with his hands resting open beside it. The entrance is physical, on foot: never a fade, never a materialization, never a descent from the sky. The saint arrives already in relation to the sign. Appearance: A young Ugandan courtier of the 1880s in plain court dress, patron of African youth, who led the pages to baptism and to martyrdom with joyful faith.
+
+(3) THE SETTLE STAYS ALIVE. The water trembles faintly and keeps holding its light, small waves rising and settling like the joyful faith he carried into the fire. The settle is never a frozen photograph: breathing, a living gaze, and the sign's own small living motion continue to the final frame, and the light holds near its peak without sagging back toward darkness.
+
+THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re-read them before generating: exactly ONE sign, never doubled, its count exact at every beat where it is countable; nothing travels airborne — everything moves low, grounded and supported; no mote fields in the dark zones; surface glow only where the saint touches the sign; no rays and no beaming halo — a thin, plain, still halo ring only where the record gives one; the saint's eyes are OPEN in every frame and in the final frame; face fidelity outranks any glow; matte painterly oil register, no glossy AI polish; no text, letters or words anywhere in any frame; silent.

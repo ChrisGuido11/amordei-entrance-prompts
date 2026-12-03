@@ -53,3 +53,12 @@ Every entrance follows the same recipe; each saint's prompt spells out his own v
 - `ALL-PROMPTS.md` — the same 167 entries in one document, in feast-date order.
 
 The first two saints on the list, St. John Damascene (Dec 4) and St. Nicholas (Dec 6), were already handed to you in chat on Dec 2, 2026; they are included here so the repo is complete and you can re-read the instructions and laws here.
+
+## Plates already made
+
+Two plates are finished and sit in this repo under `plates/`. Use them as the starting frame for their films instead of generating a plate:
+
+- St. Nicholas: `plates/nicholas-plate-r4-bare.webp`
+- St. John Damascene: `plates/damascene-plate-cell-v6.webp`
+
+Every other saint: generate his plate from his plate prompt first, as above.

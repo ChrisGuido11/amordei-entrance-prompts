@@ -6,6 +6,8 @@ You are generating the entrance films for the saints of AmorDei, a Catholic pray
 
 Every prompt file in `prompts/` opens with a LAWS BLOCK. **Before you generate any saint's plate or film, re-read the laws block at the top of his file, in full, every time, no exceptions.** The laws are printed inside every single prompt precisely so the work never drifts from saint to saint. If anything in a saint's plate or animation prompt ever seems to conflict with the laws block, the laws block wins.
 
+**Read `METHOD.md` before the laws, at the start of every saint.** It is the working order the laws serve: how Sainty builds a film, step by step — the settled painting painted and approved first, then the film animated from that painting and only from that painting. The laws are the rules; `METHOD.md` is the order of work that keeps them, and a film built out of that order has failed before it begins.
+
 **THE ARC IS THE LAW; THE STAGING IS THE SAINT'S OWN.** The style of this set is defined by THE THREE STANDARDS in `references/` — the early films: Thérèse, Peter, and Francis de Sales. The laws exist to reproduce what those films do; the whole point of the current laws is to go back to that style. Any clause, here or in a prompt, that would forbid the standards' own manner is void; where a prompt's letter and a standard's example disagree, the standard wins and the letter is read in the standard's sense. What is fixed is the arc — darkness first, the sign alone performing, the light stored and released, the saint revealed at the peak, the settle alive. How the arc is staged is the saint's own.
 
 ## HOW TO WORK THE LIST

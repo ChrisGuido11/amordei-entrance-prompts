@@ -8,10 +8,10 @@ Two parts: the worked example, St. Nicholas, verbatim as Cris set it; then the s
 
 ## THE WORKED EXAMPLE — ST. NICHOLAS OF MYRA
 
-Make the entrance film for ST. NICHOLAS OF MYRA, bishop, feast December 6. Work in four steps, in order, and do not skip ahead.
+Make the entrance film for ST. NICHOLAS OF MYRA, bishop, feast December 6. Work in four steps, in order, in one uninterrupted run, and do not skip ahead.
 
 STEP 1 — RESEARCH HIM FIRST
-Look him up in named sources (his Wikipedia entry, Butler's Lives of the Saints, CatholicSaints.Info) and confirm: an elderly bishop with a full white beard and a kind, weathered face; a bishop's mitre and vestments, the white omophorion band with dark crosses worn over them; his sign is THREE GOLD BALLS, from the story (tradition) that he secretly gave gold for the dowries of three poor daughters who had none. Tell me the reference sheet in plain text and wait for my approval before painting.
+Look him up in named sources (his Wikipedia entry, Butler's Lives of the Saints, CatholicSaints.Info) and confirm: an elderly bishop with a full white beard and a kind, weathered face; a bishop's mitre and vestments, the white omophorion band with dark crosses worn over them; his sign is THREE GOLD BALLS, from the story (tradition) that he secretly gave gold for the dowries of three poor daughters who had none. Tell me the reference sheet in plain text, then continue straight into Step 2 without waiting for my approval.
 
 STEP 2 — PAINT THE SETTLED PAINTING
 Paint him as a classical oil painting, half-length and large in the frame, in a dark room at night. He holds the three gold balls gathered in the cloth of his vestment at his waist, all three touching each other, exactly three, never more. Warm candlelit oil paint, soft visible brushwork, deep shadow, his skin living flesh, never gold. His halo is flat painted gold leaf. No text anywhere. This painting is exactly how the film ends.
@@ -32,10 +32,10 @@ Never: a fourth ball, a ball in the air at the end, a second sign, text or lette
 
 ## THE TEMPLATE — FOR THE NEXT SAINT
 
-Make the entrance film for [SAINT NAME], [TITLE], feast [FEAST DATE]. Work in four steps, in order, and do not skip ahead.
+Make the entrance film for [SAINT NAME], [TITLE], feast [FEAST DATE]. Work in five steps, in order, in one uninterrupted run, and do not skip ahead.
 
 STEP 1 — RESEARCH HIM FIRST
-Look him up in named sources (his Wikipedia entry, Butler's Lives of the Saints, CatholicSaints.Info) and confirm: [APPEARANCE from the sources]; [DRESS from the sources]; his sign is [THE SIGN], from [THE STORY BEHIND THE SIGN, with tradition labelled tradition where it is tradition]. Tell me the reference sheet in plain text and wait for my approval before painting.
+Look him up in named sources (his Wikipedia entry, Butler's Lives of the Saints, CatholicSaints.Info) and confirm: [APPEARANCE from the sources]; [DRESS from the sources]; his sign is [THE SIGN], from [THE STORY BEHIND THE SIGN, with tradition labelled tradition where it is tradition]. Tell me the reference sheet in plain text, then continue straight into Step 2 without waiting for my approval.
 
 STEP 2 — PAINT THE SETTLED PAINTING
 Paint him as a classical oil painting, half-length and large in the frame, in [HIS PLACE] at night. [THE SETTLE POSE: how he stands with the sign, exact counts named]. Warm candlelit oil paint, soft visible brushwork, deep shadow, his skin living flesh, never gold. His halo is flat painted gold leaf. No text anywhere. This painting is exactly how the film ends.

@@ -54,6 +54,7 @@ These clauses close the laws block inside every saint's prompt; they are reprodu
 23. **NO GLOBAL RAMP.** The frame's exposure NEVER rises as a whole. The walls, the floor and the air keep the darkness they are given until the sign's own light reaches them; every increase of light in the film is LOCAL — it begins inside the sign itself, at its performance's named steps, and spreads only as far as that light would truly fall. If the bare surroundings brighten together with the sign, the film has failed, however bright the sign becomes.
 24. **THE SIGN PERFORMS FIRST; HE ARRIVES AT ITS CLIMAX.** The sign's performance is the film's first event: while it performs, the saint is nowhere in the frame — not a shoulder, not a shadow, not a hem — and the held beat is long enough to store the release. He arrives AT the climax, not after the show is over: he may come during the performance's final event, revealed through its light as it peaks, already in relation to the sign and receiving it — as Peter rises while the keys still blaze above him, and as de Sales is found already holding the heart the dark has built. What stays banned is the early interruption — he never cuts the sign's sequence short — and the late arrival: he never enters a room where the event already happened and the light has finished.
 25. **THE HALO IS PAINTED.** Where his prompt gives him a halo, it is painted flat in gold leaf on the picture's own surface: a thin, still disc of the painting itself, plain, with no sparkles and no lights on it. Never a wire, never a metal hoop, never a thin outline ring floating in the air around his head. The halo is paint, not an object.
+26. **SKIN IS FLESH, NEVER GILT.** A saint's face and hands are painted living flesh, warm natural skin tones with the blood in them, never gold, bronze or metal, never the material of his sign or his halo. Gold leaf belongs only where his prompt names it — a panel's ground, a halo — and even there it never washes onto his skin: the sign's golden light may fall on him, but it never gilds him. A saint rendered as a gilded statue has failed.
 
 ## SELF-CHECK BEFORE DELIVERING EACH SAINT
 
@@ -71,6 +72,7 @@ The film:
 - [ ] Painterly oil in every frame — matte, brushwork, craquelure; no 3D render, no glossy or airbrushed surface.
 - [ ] Any flame is small, warm amber and steady — never a torch, never blue, never erupting.
 - [ ] The saint's gaze is calm, never a startled stare or lens address during the entrance, and his dress carries nothing his prompt did not name.
+- [ ] His face and hands are living flesh — warm natural skin tones with the blood in them, never gold, bronze or metal; the sign's golden light falls on him but never gilds him into a statue.
 
 The medallion:
 

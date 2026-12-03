@@ -1,6 +1,6 @@
 # AmorDei — Grok Entrance Prompts: Every Saint Without a Film
 
-**How to use this set.** Work ONE saint at a time, top to bottom. For each saint: (1) re-read the LAWS BLOCK at the top of his entry — it is printed inside every entry on purpose, so the work never drifts; (2) generate his PLATE from the plate prompt; (3) attach that plate and paste his ANIMATION PROMPT as an image-to-video generation: 10 seconds, vertical 9:16 (786×1704), silent; (4) check the film against the laws (counts exact, nothing airborne, eyes open in the final frame, the settle alive, no text) and deliver it before starting the next saint. Never batch saints together.
+**How to use this set.** Work ONE saint at a time, top to bottom. For each saint: (1) re-read the LAWS BLOCK at the top of his entry — it is printed inside every entry on purpose, so the work never drifts; (2) generate his PLATE from the plate prompt; (3) attach that plate and paste his ANIMATION PROMPT as an image-to-video generation: 10 seconds, vertical 9:16 (786×1704), silent; (4) check the film against the laws (counts exact, nothing airborne, eyes open in the final frame, the settle alive, no text); (5) generate his MEDALLION from the MEDALLION PROMPT (square still image; exactly 12 gems, alternating red and blue, counted; his own emblem at the centre; no text). Deliver all three — plate, film, medallion — before starting the next saint. Never batch saints together.
 
 **Scope.** The AmorDei catalog holds 193 saints. 26 already have live entrance films (verified against the live manifest at films.amordei.app on Dec 2, 2026) and are not in this set. This set carries the remaining 167: the 165 who had no prompt yet, plus St. John Damascene (Dec 4) and St. Nicholas (Dec 6), whose prompts were first handed to Grok in chat on Dec 2, 2026 and are included here, rebuilt to the same standard, so the set is complete in one place.
 
@@ -224,6 +224,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bound codex standing open, its pages blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The codex of his Rule — his monastic rule shaped Eastern religious life (catalog bio).
 ## 2. St. Gregory Nazianzen — Feast: January 2
 
 **Feast:** January 2  
@@ -271,6 +277,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, three gold rings interlaced, each passing through the other two. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the three interlaced rings. It is our own design, not a traditional emblem of this saint. He came to the ambo mid-sermon and laid both hands on its ledge; the three rings are designed from the Trinity he preached and defended.
 ## 3. St. Elizabeth Ann Seton — Feast: January 4
 
 **Feast:** January 4  
@@ -318,6 +330,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a child's school slate with a slate pencil resting on it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the school slate. It is our own design, not a traditional emblem of this saint. She moved between the rows of desks and took her place behind the teacher's desk; the slate is designed from her schoolroom.
 ## 4. St. John Neumann — Feast: January 5
 
 **Feast:** January 5  
@@ -365,6 +383,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a pair of worn walking boots standing beneath a window. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the walking boots. It is our own design, not a traditional emblem of this saint. He came walking along the road itself and did not stop until the chapel steps; the boots are designed from the bishop who walked his whole diocese.
 ## 5. St. André Bessette — Feast: January 6
 
 **Feast:** January 6  
@@ -412,6 +436,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a heavy wooden door standing ajar, warm light in the gap. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The college door — the door he kept as doorkeeper for forty years (catalog bio; his patronage is of caregivers and doorkeepers).
 ## 6. St. Hilary of Poitiers — Feast: January 13
 
 **Feast:** January 13  
@@ -459,6 +489,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small oil lamp with one tall flame, set in a dark window. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the lamp in the window. It is our own design, not a traditional emblem of this saint. He crossed the room slowly like a man who has walked into exile, and sat at the desk; the lamp is designed from the light he kept burning through exile.
 ## 7. St. Anthony of Egypt — Feast: January 17
 
 **Feast:** January 17  
@@ -506,6 +542,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a woven palm basket. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the woven basket. It is our own design, not a traditional emblem of this saint. The hermit who came out of his cell's low doorway to face the desert night; the basket is drawn from the desert father's handwork.
 ## 8. St. Sebastian — Feast: January 20
 
 **Feast:** January 20  
@@ -553,6 +595,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single unbroken arrow standing upright, its point in the earth. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The arrow — he survived an arrow execution only to witness again (catalog bio).
 ## 9. St. Agnes of Rome — Feast: January 21
 
 **Feast:** January 21  
@@ -600,6 +648,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single white lily standing in a small clay vase. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the white lily. It is our own design, not a traditional emblem of this saint. A girl who knelt at the bench in prayer and would not be moved; the lily is drawn from the purity her short life is remembered for.
 ## 10. St. Marianne Cope — Feast: January 23
 
 **Feast:** January 23  
@@ -647,6 +701,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single hibiscus flower in full bloom. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the hibiscus. It is our own design, not a traditional emblem of this saint. She walked the lane from the settlement gate, stopping to look in at a cottage door; the hibiscus is designed from the Hawaiian settlement she served.
 ## 11. St. Timothy — Feast: January 26
 
 **Feast:** January 26  
@@ -694,6 +754,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a rolled letter scroll standing upright in a clay jar. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The letter scroll — recipient of pastoral letters in the New Testament, bishop of Ephesus (catalog bio).
 ## 12. St. Titus — Feast: January 26
 
 **Feast:** January 26  
@@ -741,6 +807,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a steward's ring of heavy keys. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the steward's keys. It is our own design, not a traditional emblem of this saint. He walked the centre aisle with a steward's eye, straightening one bench as he passed; the keys are designed from the order he was sent to set in the churches.
 ## 13. St. Angela Merici — Feast: January 27
 
 **Feast:** January 27  
@@ -788,6 +860,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small brass hand bell. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the school bell. It is our own design, not a traditional emblem of this saint. She crossed the schoolroom to stand before the rows of empty desks; the bell is drawn from her teaching of girls.
 ## 14. St. Thomas Aquinas — Feast: January 28
 
 **Feast:** January 28  
@@ -835,6 +913,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a great bound volume, lying closed. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The Summa — in his Summa Theologica he synthesized faith and reason (catalog bio).
 ## 15. St. John Bosco — Feast: January 31
 
 **Feast:** January 31  
@@ -882,6 +966,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single leather ball resting on courtyard stones. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the courtyard ball. It is our own design, not a traditional emblem of this saint. He turned one full slow circle looking over the whole oratory courtyard; the ball is designed from the games by which he gathered his boys.
 ## 16. St. Brigid of Ireland — Feast: February 1
 
 **Feast:** February 1  
@@ -929,6 +1019,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a simple clay water jug. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The clay jug — of Kildare's foundress; legend says she once turned water into beer for a leper colony (legend, as the catalog bio names it).
 ## 17. St. Blaise — Feast: February 3
 
 **Feast:** February 3  
@@ -976,6 +1072,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, two tall candles crossed against each other in an X, bound at the crossing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The crossed candles — the traditional form of the blessing of throats, through which he is invoked (tradition, per the catalog bio).
 ## 18. St. Agatha — Feast: February 5
 
 **Feast:** February 5  
@@ -1023,6 +1125,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a length of white veil cloth draped over a dark volcanic stone. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the veil on the volcanic stone. It is our own design, not a traditional emblem of this saint. She stands in her film before her niche in Catania, under Etna; the veil and the volcano's stone are drawn from her city and her martyrdom there.
 ## 19. St. Paul Miki — Feast: February 6
 
 **Feast:** February 6  
@@ -1070,6 +1178,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a plain wooden cross planted upright. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His cross — crucified at Nagasaki with twenty-five companions, from the cross he preached forgiveness (catalog bio).
 ## 20. St. Josephine Bakhita — Feast: February 8
 
 **Feast:** February 8  
@@ -1117,6 +1231,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, two broken shackle rings lying open on the floor. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the broken shackles. It is our own design, not a traditional emblem of this saint. She came slowly down the corridor past every closed door and looked back at the open door; the broken shackles are designed from the slavery she was freed from.
 ## 21. St. Scholastica — Feast: February 10
 
 **Feast:** February 10  
@@ -1164,6 +1284,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a white dove perched on a windowsill. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the dove on the sill. It is our own design, not a traditional emblem of this saint. She took her seat across from the empty stool and folded her hands as the first wind shook the window; the dove is designed from the soul her brother saw rise like a dove.
 ## 22. St. Valentine — Feast: February 14
 
 **Feast:** February 14  
@@ -1211,6 +1337,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, two white doves standing side by side. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the two doves. It is our own design, not a traditional emblem of this saint. He came to the altar and knelt in prayer for the couples he served; the two doves are designed from those couples.
 ## 23. St. Polycarp of Smyrna — Feast: February 23
 
 **Feast:** February 23  
@@ -1258,6 +1390,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bishop's chair beside a stack of unburned firewood. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the chair and the firewood. It is our own design, not a traditional emblem of this saint. The old man who came to stand beside his chair, straight as a young man; the firewood is designed from the pyre prepared for the bishop of Smyrna who would not curse his Lord.
 ## 24. St. David of Wales — Feast: March 1
 
 **Feast:** March 1  
@@ -1305,6 +1443,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bunch of leeks tied with twine. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the leeks. It is our own design, not a traditional emblem of this saint. The Welsh monk who came through his cell's low door to pray at the window; the leek is designed from his Wales.
 ## 25. St. Katharine Drexel — Feast: March 3
 
 **Feast:** March 3  
@@ -1352,6 +1496,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small new wooden school desk. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the school desk. It is our own design, not a traditional emblem of this saint. She moved down the aisle between the new desks of the school her fortune built; the desk is designed from the schools she founded with that fortune.
 ## 26. St. Casimir — Feast: March 4
 
 **Feast:** March 4  
@@ -1399,6 +1549,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a princely crown set down on bare floorboards beside a kneeling stool. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the crown set aside. It is our own design, not a traditional emblem of this saint. A prince who closed the chapel door on the court behind him and knelt at the prie-dieu; the crown is the one he set aside for prayer.
 ## 27. St. Perpetua — Feast: March 7
 
 **Feast:** March 7  
@@ -1446,6 +1602,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small bound writing tablet lying open, its surface blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Her prison diary — her diary reveals raw human fear transformed into supernatural peace (catalog bio).
 ## 28. St. Louise de Marillac — Feast: March 15
 
 **Feast:** March 15  
@@ -1493,6 +1655,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a folded white cornette, the winged headdress of her sisters. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the cornette. It is our own design, not a traditional emblem of this saint. She stooped to the basket at the poor family's door before knocking; the cornette is designed from the sisters she gathered for that service.
 ## 29. St. Cuthbert of Lindisfarne — Feast: March 20
 
 **Feast:** March 20  
@@ -1540,6 +1708,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small wooden rowing boat drawn up on the shore, one oar resting across it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the rowing boat. It is our own design, not a traditional emblem of this saint. He came along the shore from his hermitage and stood looking out to sea; the boat is designed from the island hermit's crossings.
 ## 30. St. Toribio of Mogrovejo — Feast: March 23
 
 **Feast:** March 23  
@@ -1587,6 +1761,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bishop's wide-brimmed travelling hat resting on a step. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the travelling hat. It is our own design, not a traditional emblem of this saint. He came down the mountain path staffless and footsore and climbed the church steps; the hat is designed from the bishop who walked his vast diocese on foot.
 ## 31. St. Oscar Romero — Feast: March 24
 
 **Feast:** March 24  
@@ -1634,6 +1814,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a plain chalice. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The chalice — the vessel of the Mass he was celebrating when he was assassinated in 1980 (catalog bio).
 ## 32. St. Margaret Clitherow — Feast: March 25
 
 **Feast:** March 25  
@@ -1681,6 +1867,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a tiny hidden door set flush into a panelled wall. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the hidden door. It is our own design, not a traditional emblem of this saint. She bolted her own front door and carried her ordinary steps up to the upper room; the hidden door is designed from the priests she sheltered in her house.
 ## 33. St. Pedro Calungsod — Feast: April 2
 
 **Feast:** April 2  
@@ -1728,6 +1920,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a large conch shell resting on beach stones. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the conch shell. It is our own design, not a traditional emblem of this saint. The teenager who came along the beach and stood between the candle and the open shore, facing outward; the shell is designed from that shore where he witnessed.
 ## 34. St. Isidore of Seville — Feast: April 4
 
 **Feast:** April 4  
@@ -1775,6 +1973,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a great bound codex, lying closed. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The great codex — the gathered learning by which he preserved classical learning for a new Christian age (catalog bio).
 ## 35. St. Gemma Galgani — Feast: April 11
 
 **Feast:** April 11  
@@ -1822,6 +2026,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a crown of thorns resting on a plain chair. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the crown of thorns. It is our own design, not a traditional emblem of this saint. She knelt at the chair by the bed in her sickroom, moving like someone in pain; the crown is designed from the suffering she bore in that room.
 ## 36. St. Expeditus — Feast: April 19
 
 **Feast:** April 19  
@@ -1869,6 +2079,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bronze sundial, its shadow-pointer at the day's height. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the sundial. It is our own design, not a traditional emblem of this saint. The soldier who walked in at a brisk pace without a single pause, already facing the way onward; the sundial is designed from his urgency, his refusal to put off until tomorrow.
 ## 37. St. Anselm of Canterbury — Feast: April 21
 
 **Feast:** April 21  
@@ -1916,6 +2132,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, an open manuscript, its pages blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His manuscript — the writing in which he sought understanding, “faith seeking understanding,” and wrote on why God became man (catalog bio).
 ## 38. St. George — Feast: April 23
 
 **Feast:** April 23  
@@ -1963,6 +2185,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a soldier's spear planted upright in the earth. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The spear — of his legendary battle with the dragon, the icon of good conquering evil (tradition, per the catalog bio).
 ## 39. St. Mark the Evangelist — Feast: April 25
 
 **Feast:** April 25  
@@ -2010,6 +2238,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a papyrus scroll half-unrolled, blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His Gospel scroll — author of the earliest Gospel, a vivid account that races toward the Cross and the empty tomb (catalog bio).
 ## 40. St. Zita — Feast: April 27
 
 **Feast:** April 27  
@@ -2057,6 +2291,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a polished copper cooking pot. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the copper pot. It is our own design, not a traditional emblem of this saint. She came in through the back door and set one vessel to rights on the kitchen table; the pot is designed from the household work she sanctified.
 ## 41. St. Gianna Beretta Molla — Feast: April 28
 
 **Feast:** April 28  
@@ -2104,6 +2344,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a doctor's stethoscope resting in a neat coil. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the stethoscope. It is our own design, not a traditional emblem of this saint. She crossed her clinic at a working mother's brisk pace and gave the room her complete attention; the instrument is designed from her work as a doctor.
 ## 42. St. Louis de Montfort — Feast: April 28
 
 **Feast:** April 28  
@@ -2151,6 +2397,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a rosary of dark wooden beads draped over a plain cross. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The rosary on the cross — he wandered France with a love of the Cross and the Rosary (catalog bio).
 ## 43. St. Peregrine Laziosi — Feast: May 1
 
 **Feast:** May 1  
@@ -2198,6 +2450,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a plain wooden crucifix standing upright. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The crucifix — healed of a grave cancer after a vision of Christ from the Cross; the crucifix is the object of that recorded vision (catalog bio).
 ## 44. St. Athanasius — Feast: May 2
 
 **Feast:** May 2  
@@ -2245,6 +2503,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, an iron anchor resting on harbour stones. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the anchor. It is our own design, not a traditional emblem of this saint. An exile who came home again through the ajar door, five times exiled from his see of Alexandria; the anchor is designed from those sea journeys of exile and return.
 ## 45. St. James the Less — Feast: May 3
 
 **Feast:** May 3  
@@ -2292,6 +2556,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, an unrolled parchment, blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His letter — the New Testament letter that urges believers to live faith through works of mercy (catalog bio).
 ## 46. St. Philip the Apostle — Feast: May 3
 
 **Feast:** May 3  
@@ -2339,6 +2609,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a woven basket holding five small loaves. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the basket of loaves. It is our own design, not a traditional emblem of this saint. He stopped beside the candle and turned back with one hand raised in invitation; the loaves are designed from his question at the feeding of the crowd, and his invitation to come and see.
 ## 47. St. Florian — Feast: May 4
 
 **Feast:** May 4  
@@ -2386,6 +2662,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a wooden bucket brimming with water. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The bucket of water — his traditional emblem for quenching flames; he is long invoked against fire and danger (tradition, per the catalog bio).
 ## 48. St. Damien of Molokai — Feast: May 10
 
 **Feast:** May 10  
@@ -2433,6 +2715,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a plain wooden coffin, its lid leaning beside it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The coffin he built — he built homes, churches and coffins with his own hands for the leper colony on Molokai (catalog bio).
 ## 49. St. Matthias the Apostle — Feast: May 14
 
 **Feast:** May 14  
@@ -2480,6 +2768,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, two small marked stones, the casting lots, resting in a shallow clay bowl. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The casting lots — he was chosen by lot to take Judas's place among the Twelve after the Ascension (catalog bio).
 ## 50. St. Isidore the Farmer — Feast: May 15
 
 **Feast:** May 15  
@@ -2527,6 +2821,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a wooden plow standing at rest in a cut furrow. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The plow — by the legend the bio carries, angels plowed his fields while he prayed; he is patron of farmers and labourers (tradition, per the catalog bio).
 ## 51. St. Bede the Venerable — Feast: May 25
 
 **Feast:** May 25  
@@ -2574,6 +2874,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, an open manuscript on a sloped desk, its ruled lines carrying no readable words. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His manuscript — the scholarship he wrote by candlelight in Northumbria, which made him the father of English history (catalog bio).
 ## 52. St. Philip Neri — Feast: May 26
 
 **Feast:** May 26  
@@ -2621,6 +2927,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single globe of living fire, one sphere of gold flame. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The globe of fire — the globe of fire that entered his breast as he prayed in the catacomb before Pentecost 1544 (tradition: Bacci's account in the Catholic Encyclopedia, per his dossier).
 ## 53. St. Augustine of Canterbury — Feast: May 27
 
 **Feast:** May 27  
@@ -2668,6 +2980,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a rough foundation stone with a plain cross cut into its face. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the foundation stone. It is our own design, not a traditional emblem of this saint. Sent by Gregory the Great to the Anglo-Saxons, he knelt on new ground at Canterbury; the stone is designed from the first ground of that mission.
 ## 54. St. Paul VI — Feast: May 29
 
 **Feast:** May 29  
@@ -2715,6 +3033,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, two plain chairs facing each other across an open doorway. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the two chairs. It is our own design, not a traditional emblem of this saint. The bio names his guidance of the Church through Vatican II's conclusion; he stood at the lectern facing the empty seats, and the two facing chairs are designed from the dialogue he opened.
 ## 55. St. Joan of Arc — Feast: May 30
 
 **Feast:** May 30  
@@ -2762,6 +3086,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a white banner on a tall lance, the banner plain and carrying no lettering of any kind. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Her white banner — her received emblem in tradition (tradition, per the catalog bio).
 ## 56. St. Justin Martyr — Feast: June 1
 
 **Feast:** June 1  
@@ -2809,6 +3139,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bound codex lying open, its pages blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His Apology — the codex in which he explained Christian worship to the Roman world (catalog bio).
 ## 57. St. Charles Lwanga — Feast: June 3
 
 **Feast:** June 3  
@@ -2856,6 +3192,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a clay bowl of clear water. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The baptismal bowl — the water of the baptism he led the young pages to, protecting them from the king (catalog bio).
 ## 58. St. Boniface — Feast: June 5
 
 **Feast:** June 5  
@@ -2903,6 +3245,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a great oak split in two, lying beside its stump. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The felled oak — the oak of Thor he felled as a sign that Christ conquers fear (catalog bio).
 ## 59. St. Norbert — Feast: June 6
 
 **Feast:** June 6  
@@ -2950,6 +3298,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a monstrance holding the Host. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The monstrance — a preacher of the Eucharist, the monstrance is his traditional emblem (tradition, per the catalog bio).
 ## 60. St. Columba — Feast: June 9
 
 **Feast:** June 9  
@@ -2997,6 +3351,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a hand-copied manuscript lying open, its pages blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His copied manuscript — the manuscripts he copied by hand as founder of Iona (catalog bio).
 ## 61. St. Ephrem the Syrian — Feast: June 9
 
 **Feast:** June 9  
@@ -3044,6 +3404,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small harp standing upright. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The harp — he is the deacon and Doctor called the Harp of the Holy Spirit, whose hymns taught the faith in Syriac (catalog bio).
 ## 62. St. Barnabas — Feast: June 11
 
 **Feast:** June 11  
@@ -3091,6 +3457,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a leather purse tipped open, its coins poured out on a table. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the emptied purse. It is our own design, not a traditional emblem of this saint. The bio names his encouragement, the land he sold and gave away, and his missions; the emptied purse is designed from the gift he made of his own field.
 ## 63. St. Aloysius Gonzaga — Feast: June 21
 
 **Feast:** June 21  
@@ -3138,6 +3510,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a folded white linen cloth resting on a plain table. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the folded cloth. It is our own design, not a traditional emblem of this saint. He walked in carrying a folded cloth over one arm to the plague bedside; the bio records his service of plague victims and his patronage of youth and purity.
 ## 64. St. John Fisher — Feast: June 22
 
 **Feast:** June 22  
@@ -3185,6 +3563,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a plain gold ring resting on an open book whose pages carry no readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the ring on the book. It is our own design, not a traditional emblem of this saint. The bio names his learning, his refusal of Henry VIII's divorce, and his martyrdom; the ring on the book is designed from the bishop scholar who would not bend.
 ## 65. St. John the Baptist — Feast: June 24
 
 **Feast:** June 24  
@@ -3232,6 +3616,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a folded camel-hair cloak with a leather belt laid across it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the camel-hair cloak. It is our own design, not a traditional emblem of this saint. He came out of the wilderness and pointed past himself, down the path, to the Lamb of God; the rough cloak is designed from his wilderness dress.
 ## 66. St. Josemaría Escrivá — Feast: June 26
 
 **Feast:** June 26  
@@ -3279,6 +3669,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a neat stack of filed papers with a pen laid straight across the top, the papers blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The desk of ordinary work — he taught the sanctification of ordinary work, naming tasks from filing reports to washing dishes (catalog bio).
 ## 67. St. Irenaeus of Lyons — Feast: June 28
 
 **Feast:** June 28  
@@ -3326,6 +3722,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, two cords twisted together into a single rope. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the two cords in one rope. It is our own design, not a traditional emblem of this saint. He laid his hand on the Scripture codex; the bio names his holding Scripture and Tradition together, and the twisted cords are designed from that holding.
 ## 68. St. Paul the Apostle — Feast: June 29
 
 **Feast:** June 29  
@@ -3373,6 +3775,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bundle of tied scrolls, one half-unrolled, all blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His letters — thirteen letters bearing his name came out of his years of travel; patron of missionaries and writers (catalog bio).
 ## 69. St. Junípero Serra — Feast: July 1
 
 **Feast:** July 1  
@@ -3420,6 +3828,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small adobe mission church in miniature, with one bell tower. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the little mission church. It is our own design, not a traditional emblem of this saint. The bio names the California missions he founded and the vast distances he travelled despite pain, favouring one leg; the little church is designed from those missions.
 ## 70. St. Thomas the Apostle — Feast: July 3
 
 **Feast:** July 3  
@@ -3467,6 +3881,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a carpenter's square, its two arms at a true right angle. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the carpenter's square. It is our own design, not a traditional emblem of this saint. He stood before the candle with one hand half raised, as if still asking to see; the square is designed from the builder's measure, for the apostle who asked for proof and then believed.
 ## 71. St. Elizabeth of Portugal — Feast: July 4
 
 **Feast:** July 4  
@@ -3514,6 +3934,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, two olive branches crossed one over the other. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the crossed olive branches. It is our own design, not a traditional emblem of this saint. The bio names her peacemaking between warring relatives; the crossed branches are designed from the peace she made.
 ## 72. St. Pier Giorgio Frassati — Feast: July 4
 
 **Feast:** July 4  
@@ -3561,6 +3987,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a coiled climbing rope with an ice axe laid across it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The rope and ice axe — the young climber whose motto was “To the heights” (catalog bio).
 ## 73. St. Maria Goretti — Feast: July 6
 
 **Feast:** July 6  
@@ -3608,6 +4040,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a child's white dress, folded neatly. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the folded white dress. It is our own design, not a traditional emblem of this saint. The bio names her martyrdom and her deathbed forgiveness of her attacker; the folded dress is designed from the purity she kept and the forgiveness she gave.
 ## 74. St. Augustine Zhao Rong — Feast: July 9
 
 **Feast:** July 9  
@@ -3655,6 +4093,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a soldier's helmet resting beside a folded white stole. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the helmet and the stole. It is our own design, not a traditional emblem of this saint. His journey was from soldier escort to priest, and in his film the laid-down sword is left behind him; the helmet beside the stole tells that journey.
 ## 75. St. Kateri Tekakwitha — Feast: July 14
 
 **Feast:** July 14  
@@ -3702,6 +4146,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a ring of smooth river stones laid in a circle. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the ring of stones. It is our own design, not a traditional emblem of this saint. She knelt at the ring of stones in the clearing between the pines; the bio names her conversion and her patronage of ecology and Native peoples, and the ring is taken from her own place of prayer.
 ## 76. St. Bonaventure — Feast: July 15
 
 **Feast:** July 15  
@@ -3749,6 +4199,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a cardinal's broad red galero hat resting on a lectern. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the cardinal's galero. It is our own design, not a traditional emblem of this saint. The Seraphic Doctor who stood reading at the lectern and mapped the soul's journey to God; the galero is designed from the cardinal's hat he received.
 ## 77. St. Mary Magdalene — Feast: July 22
 
 **Feast:** July 22  
@@ -3796,6 +4252,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a great round stone, rolled aside. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The tomb stone — faithful at the Cross and the empty tomb, she was first to announce the Resurrection (catalog bio).
 ## 78. St. Bridget of Sweden — Feast: July 23
 
 **Feast:** July 23  
@@ -3843,6 +4305,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bound book lying closed, a ribbon marking a page inside. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The book of her Revelations — the revelations that stirred reform in Church and society (catalog bio).
 ## 79. St. Charbel Makhlouf — Feast: July 24
 
 **Feast:** July 24  
@@ -3890,6 +4358,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a woven prayer mat, rolled and tied. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the rolled prayer mat. It is our own design, not a traditional emblem of this saint. He knelt on the mat in his cell; the bio names only his hidden life of silence, the Eucharist and poverty, and the mat is drawn from that poverty.
 ## 80. St. Kinga of Poland — Feast: July 24
 
 **Feast:** July 24  
@@ -3937,6 +4411,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a rough block of rock salt, its crystal faces uncut. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The block of salt — she is associated with the Wieliczka salt legend (tradition, as carried in the catalog bio).
 ## 81. St. Christopher — Feast: July 25
 
 **Feast:** July 25  
@@ -3984,6 +4464,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a tall traveller's staff planted upright. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The traveller's staff — of the giant who carried the Christ Child across the river; he is the beloved patron of travellers (the legend as carried in the catalog bio).
 ## 82. St. James the Greater — Feast: July 25
 
 **Feast:** July 25  
@@ -4031,6 +4517,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a pilgrim's staff with a scallop shell resting against it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The staff and scallop — his shrine at Compostela still draws pilgrims who walk long roads of faith; the scallop is the traditional badge of his pilgrims (tradition, per the catalog bio).
 ## 83. St. Anne — Feast: July 26
 
 **Feast:** July 26  
@@ -4078,6 +4570,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small wooden cradle, empty, with a folded cloth laid inside it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the waiting cradle. It is our own design, not a traditional emblem of this saint. The bio names her motherhood of Mary and her invocation by those who wait for children; the empty cradle is designed from that long waiting.
 ## 84. St. Joachim — Feast: July 26
 
 **Feast:** July 26  
@@ -4125,6 +4623,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bunch of ripe grapes hanging above a wooden bench. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the grapes above the bench. It is our own design, not a traditional emblem of this saint. The bio names his fatherhood of Mary, faithful fatherhood and patient hope; he rested his hand on the courtyard bench, and the grapes are designed from the fruit that came of that patience.
 ## 85. St. Martha — Feast: July 29
 
 **Feast:** July 29  
@@ -4172,6 +4676,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a water jug with a folded serving towel draped over its rim. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the jug and towel. It is our own design, not a traditional emblem of this saint. She crossed the serving room and stopped with her hands finally still at her sides; the jug and towel are the tools of her service, designed from the work she laid down.
 ## 86. Bl. Solanus Casey — Feast: July 30
 
 **Feast:** July 30  
@@ -4219,6 +4729,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, his violin, standing upright. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His violin — the instrument he played, kept by the door where he served as doorkeeper (catalog bio).
 ## 87. St. Alphonsus Liguori — Feast: August 1
 
 **Feast:** August 1  
@@ -4266,6 +4782,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a wooden confessional grille, a small lattice panel. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the confessional grille. It is our own design, not a traditional emblem of this saint. He paused at the candle as a confessor pauses for a penitent, and knelt despite his age; the grille is drawn from his life in the confessional.
 ## 88. St. John Vianney — Feast: August 4
 
 **Feast:** August 4  
@@ -4313,6 +4835,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, an hourglass, its sand half-run. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the hourglass. It is our own design, not a traditional emblem of this saint. He took his stand facing the door, available as he was for sixteen hours a day; the hourglass is designed from those hours given to penitents.
 ## 89. St. Dominic — Feast: August 8
 
 **Feast:** August 8  
@@ -4360,6 +4888,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a pair of worn travelling sandals set down at a threshold. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the sandals at the threshold. It is our own design, not a traditional emblem of this saint. He walked in barefoot off the road and shook the dust at the threshold before preaching; the sandals are designed from the preacher's road.
 ## 90. Bl. Franz Jägerstätter — Feast: August 9
 
 **Feast:** August 9  
@@ -4407,6 +4941,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single open right hand raised, palm outward, empty. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the raised open hand. It is our own design, not a traditional emblem of this saint. The hand is the one he would not lift to swear the oath demanded of him; a farmer of St. Radegund, he faced the crowd's demand and refused.
 ## 91. St. Edith Stein — Feast: August 9
 
 **Feast:** August 9  
@@ -4454,6 +4994,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a plain wooden cross. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The Cross — of her Carmelite name, Teresa Benedicta of the Cross (catalog bio).
 ## 92. St. Lawrence — Feast: August 10
 
 **Feast:** August 10  
@@ -4501,6 +5047,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a wooden chest standing open and empty. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the open chest. It is our own design, not a traditional emblem of this saint. He ran his hand along the store-room's empty shelf and turned to present his treasure; the empty chest is designed from the treasure he gave away to the poor.
 ## 93. St. Clare of Assisi — Feast: August 11
 
 **Feast:** August 11  
@@ -4548,6 +5100,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a monstrance holding the Host. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The monstrance — the Blessed Sacrament she held up to repel the invaders at her convent (catalog bio).
 ## 94. St. Philomena — Feast: August 11
 
 **Feast:** August 11  
@@ -4595,6 +5153,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small bunch of violets laid on a stone slab. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the violets. It is our own design, not a traditional emblem of this saint. The girl who walked the catacomb passage and stopped before the niche, facing outward toward those who seek her; the violets are designed from the flowers left at such a tomb.
 ## 95. St. Maximilian Kolbe — Feast: August 14
 
 **Feast:** August 14  
@@ -4642,6 +5206,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single tin bowl resting on bare floor. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the tin bowl. It is our own design, not a traditional emblem of this saint. He took his place in the spot he chose for another man, standing calmly in it; his recorded patronage is of prisoners and sacrifice, and the bowl is designed from that place he took.
 ## 96. St. Roch — Feast: August 16
 
 **Feast:** August 16  
@@ -4689,6 +5259,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single loaf of bread. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The loaf — the catalog bio shows him with the dog that brought him bread; he cared for plague victims (catalog bio).
 ## 97. St. John Eudes — Feast: August 19
 
 **Feast:** August 19  
@@ -4736,6 +5312,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a carved heart. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The heart — he spread devotion to the Hearts of Jesus and Mary (catalog bio).
 ## 98. St. Bernard of Clairvaux — Feast: August 20
 
 **Feast:** August 20  
@@ -4783,6 +5365,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single white quill standing in an inkwell. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the quill. It is our own design, not a traditional emblem of this saint. He crossed to the chapter-room desk as if to write, then folded his hands instead; the quill is drawn from the writings of Clairvaux's abbot.
 ## 99. St. Rose of Lima — Feast: August 23
 
 **Feast:** August 23  
@@ -4830,6 +5418,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single rose in full bloom. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The rose — her documented emblem (Catholic Encyclopedia, as recorded in the app's saint-row icon library).
 ## 100. St. Bartholomew the Apostle — Feast: August 24
 
 **Feast:** August 24  
@@ -4877,6 +5471,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a fig branch bearing three ripe figs. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the fig branch. It is our own design, not a traditional emblem of this saint. An apostle who came off the far road without hesitation; the fig branch is designed from Nathanael's moment under the fig tree, the name tradition gives him.
 ## 101. St. Genesius of Rome — Feast: August 25
 
 **Feast:** August 25  
@@ -4924,6 +5524,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a plain bowl of water. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The bowl of water — the baptism he mocked on stage and then, mid-performance, truly received (tradition, as the catalog bio frames it).
 ## 102. St. Louis IX of France — Feast: August 25
 
 **Feast:** August 25  
@@ -4971,6 +5577,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a crown resting on a plain cushion. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His crown — he bore the weight of crusade and crown, and prayed the Hours (catalog bio).
 ## 103. St. Aidan of Lindisfarne — Feast: August 31
 
 **Feast:** August 31  
@@ -5018,6 +5630,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a traveller's lantern standing on a stone causeway above dark water. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the lantern on the causeway. It is our own design, not a traditional emblem of this saint. He came up from the Lindisfarne causeway and left the door open behind him for the next traveller; the lantern is for the road he kept open to others.
 ## 104. St. Gregory the Great — Feast: September 3
 
 **Feast:** September 3  
@@ -5065,6 +5683,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a papal tiara set down on the lowest choir step. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the tiara on the lowest step. It is our own design, not a traditional emblem of this saint. He inclined his head at the altar and took the lowest place, the servant of the servants of God; the tiara is designed from the papacy he laid low.
 ## 105. St. Teresa of Calcutta — Feast: September 5
 
 **Feast:** September 5  
@@ -5112,6 +5736,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a folded white cloth banded with three blue stripes, laid flat. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the folded sari cloth. It is our own design, not a traditional emblem of this saint. Her own candle is her film's sign, a candle and not an emblem; the cloth is designed from the white sari with three blue stripes her sisters wear, named in her entry's own description of her.
 ## 106. St. Peter Claver — Feast: September 9
 
 **Feast:** September 9  
@@ -5159,6 +5789,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a coil of heavy anchor chain with a loaf of bread resting on it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the chain and the loaf. It is our own design, not a traditional emblem of this saint. He crossed quickly from the harbour door and dropped to one knee at the level of those he served; the chain is the ships' chain, and the loaf the comfort he carried aboard.
 ## 107. St. Nicholas of Tolentino — Feast: September 10
 
 **Feast:** September 10  
@@ -5206,6 +5842,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single bright star standing alone in darkness. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the star. It is our own design, not a traditional emblem of this saint. He made his way stall by stall to begin the night's prayer; the star is designed from the night watch he kept in prayer for others.
 ## 108. St. John Chrysostom — Feast: September 13
 
 **Feast:** September 13  
@@ -5253,6 +5895,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bronze eagle lectern, its wings spread to hold a book. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the eagle lectern. It is our own design, not a traditional emblem of this saint. He ascended toward the ambo and stood facing the empty church as if to preach once more; the lectern is designed from the preaching that named him golden-mouthed.
 ## 109. St. Cyprian of Carthage — Feast: September 16
 
 **Feast:** September 16  
@@ -5300,6 +5948,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a tall bishop's chair standing empty at a table's head. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the bishop's chair. It is our own design, not a traditional emblem of this saint. He stood beside the candle with a bishop's calm, facing the door his flock would enter; the cathedra is designed from his see at Carthage.
 ## 110. St. Hildegard of Bingen — Feast: September 17
 
 **Feast:** September 17  
@@ -5347,6 +6001,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a living green branch with fresh leaves laid flat. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the green branch. It is our own design, not a traditional emblem of this saint. She stood at the abbey worktable listening toward the window; the branch is designed from the greening life, the viriditas, that fills her writings.
 ## 111. St. Robert Bellarmine — Feast: September 17
 
 **Feast:** September 17  
@@ -5394,6 +6054,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a cardinal's red biretta resting on a desk. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the red biretta. It is our own design, not a traditional emblem of this saint. He set his chair straight as he passed and sat down with his hands folded; the biretta is designed from the cardinal and teacher at his desk.
 ## 112. St. Andrew Kim Taegon — Feast: September 20
 
 **Feast:** September 20  
@@ -5441,6 +6107,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a letter folded once and sealed, its surface blank. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His final letter — the letter that urged the faithful to stay steadfast in persecution (catalog bio).
 ## 113. St. Matthew the Apostle — Feast: September 21
 
 **Feast:** September 21  
@@ -5488,6 +6160,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bound book resting open, its pages blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His Gospel — called from his tax booth, his Gospel highlights mercy for sinners (catalog bio).
 ## 114. St. Thérèse Couderc — Feast: September 26
 
 **Feast:** September 26  
@@ -5535,6 +6213,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small plain wooden chair set slightly apart from the others. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the plainest chair. It is our own design, not a traditional emblem of this saint. She crossed quietly and took the plainest chair, content to be overlooked; the chair is the one she chose, designed from her hidden humility.
 ## 115. Sts. Cosmas and Damian — Feast: September 26
 
 **Feast:** September 26  
@@ -5582,6 +6266,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, two small medicine jars standing side by side. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the two medicine jars. It is our own design, not a traditional emblem of this saint. The twin brothers who took their places together at the treatment table; the paired jars are designed from their shared work as physicians.
 ## 116. St. Vincent de Paul — Feast: September 27
 
 **Feast:** September 27  
@@ -5629,6 +6319,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a long table set with a row of plain empty bowls. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the row of bowls. It is our own design, not a traditional emblem of this saint. He walked the length of the long table and stood at its head with a father's eye; the bowls are designed from the poor who were fed at his tables.
 ## 117. St. Lorenzo Ruiz — Feast: September 28
 
 **Feast:** September 28  
@@ -5676,6 +6372,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single palm frond laid across a threshold. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the palm frond. It is our own design, not a traditional emblem of this saint. The young father who stood in his cell ready to answer again; the palm is designed from the martyr's crown he won so far from home.
 ## 118. St. Wenceslaus — Feast: September 28
 
 **Feast:** September 28  
@@ -5723,6 +6425,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a faggot of firewood bound with rope. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the bound firewood. It is our own design, not a traditional emblem of this saint. He crossed the dark floor and knelt below the altar step; the firewood is designed from the fuel carried through the snow to the poor man's door.
 ## 119. St. Gabriel the Archangel — Feast: September 29
 
 **Feast:** September 29  
@@ -5770,6 +6478,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a herald's long trumpet. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the herald's trumpet. It is our own design, not a traditional emblem of this saint. The messenger who took his stand with his announcement ready; the trumpet is designed from the archangel's errand of announcement.
 ## 120. St. Michael the Archangel — Feast: September 29
 
 **Feast:** September 29  
@@ -5817,6 +6531,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a round bronze shield standing upright. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the shield. It is our own design, not a traditional emblem of this saint. He strode across the height at a commander's pace and planted himself facing outward over the dark, on guard; the shield is designed from the archangel's guard.
 ## 121. St. Raphael the Archangel — Feast: September 29
 
 **Feast:** September 29  
@@ -5864,6 +6584,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single river fish resting on a flat stone. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the fish on the stone. It is our own design, not a traditional emblem of this saint. He sat down at the resting place as one who journeys with you, at a travelling companion's pace; the fish is designed from the journey he made beside Tobias.
 ## 122. St. Jerome — Feast: September 30
 
 **Feast:** September 30  
@@ -5911,6 +6637,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bound manuscript lying open, its pages blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The Vulgate — the Bible he translated into Latin in a Bethlehem cave (catalog bio).
 ## 123. St. Theodore Guérin — Feast: October 3
 
 **Feast:** October 3  
@@ -5958,6 +6690,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a woodsman's axe leaning against a door frame. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the axe. It is our own design, not a traditional emblem of this saint. She crossed between the benches of her schoolhouse and stood looking over her school; the axe is designed from the frontier woods her school was cleared from.
 ## 124. St. Bruno — Feast: October 6
 
 **Feast:** October 6  
@@ -6005,6 +6743,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a human skull resting on a plain shelf. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the skull. It is our own design, not a traditional emblem of this saint. He closed his cell door softly and stood in the prayer corner; the skull is the Carthusian cell's memento mori, drawn from his hidden life of silence.
 ## 125. Our Lady of the Rosary — Feast: October 7
 
 **Feast:** October 7  
@@ -6052,6 +6796,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a rosary looped in a full circle, its beads even, a small plain cross at its base. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The Rosary — the Church honours Mary under this title for the Rosary; Pius V asked Christians to pray it before Lepanto (catalog bio).
 ## 126. St. John XXIII — Feast: October 11
 
 **Feast:** October 11  
@@ -6099,6 +6849,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, an open window, its two casements swung wide, plain curtains stirring. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the open window. It is our own design, not a traditional emblem of this saint. He ambled down the aisle smiling at the empty seats; the open window is designed from the pope who opened the Church's windows and called her council.
 ## 127. St. Carlo Acutis — Feast: October 12
 
 **Feast:** October 12  
@@ -6146,6 +6902,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single round Eucharistic host, a plain disc with a small cross embossed at its centre. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The Eucharist — the host he documented miracle by miracle and called his highway to heaven (catalog bio).
 ## 128. St. Edward the Confessor — Feast: October 13
 
 **Feast:** October 13  
@@ -6193,6 +6955,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a mason's trowel and a plumb line resting on a column base. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the trowel and plumb line. It is our own design, not a traditional emblem of this saint. He crossed the nave of his unfinished abbey and laid a hand on its first column; the mason's tools are designed from the abbey he was building.
 ## 129. St. Hedwig of Silesia — Feast: October 16
 
 **Feast:** October 16  
@@ -6240,6 +7008,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a basket filled with loaves, an alms basket. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the alms basket. It is our own design, not a traditional emblem of this saint. She crossed the cloister walkway to stand beside the alms table; the basket is designed from the alms she gave.
 ## 130. St. Margaret Mary Alacoque — Feast: October 16
 
 **Feast:** October 16  
@@ -6287,6 +7061,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, the Sacred Heart: a heart crowned with thorns and bearing a small cross above it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The Sacred Heart — she received visions of the Sacred Heart of Jesus (catalog bio).
 ## 131. St. Ignatius of Antioch — Feast: October 17
 
 **Feast:** October 17  
@@ -6334,6 +7114,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a sheaf of ripe wheat. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The sheaf of wheat — he called himself “wheat of Christ,” ready to be ground (catalog bio).
 ## 132. St. Luke the Evangelist — Feast: October 18
 
 **Feast:** October 18  
@@ -6381,6 +7167,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, an open book, its pages blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His Gospel — he is author of the third Gospel and of the Acts of the Apostles (catalog bio).
 ## 133. St. Isaac Jogues — Feast: October 19
 
 **Feast:** October 19  
@@ -6428,6 +7220,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a pair of snowshoes leaning against a cabin door. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the snowshoes. It is our own design, not a traditional emblem of this saint. He came out of the tree line and stopped before the cabin window, returned to the mission that maimed him; the snowshoes are designed from his winter journeys in that mission country.
 ## 134. St. Jean de Brébeuf — Feast: October 19
 
 **Feast:** October 19  
@@ -6475,6 +7273,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a written sheet, its surface marked with fine lines but no readable words. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The hymn sheet — his Huron Christmas hymn, written in the language he mastered (catalog bio).
 ## 135. St. Laura Montoya — Feast: October 21
 
 **Feast:** October 21  
@@ -6522,6 +7326,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a woven hammock strung between two wooden posts. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the hammock. It is our own design, not a traditional emblem of this saint. She took her place at the teacher's desk in the schoolroom; the hammock is designed from the jungle missions of Colombia where she taught.
 ## 136. St. John Paul II — Feast: October 22
 
 **Feast:** October 22  
@@ -6569,6 +7379,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small globe of the world, its lands and seas painted in miniature. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the globe. It is our own design, not a traditional emblem of this saint. He crossed the square from the basilica side and turned to face the square he so often filled; the globe is designed from the pope who carried his ministry to the whole world.
 ## 137. St. Anthony Mary Claret — Feast: October 24
 
 **Feast:** October 24  
@@ -6616,6 +7432,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a freshly printed sheet, its print shown only as fine dark lines, no readable words. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The printed page — the press he used for evangelization (catalog bio).
 ## 138. St. Jude Thaddeus — Feast: October 28
 
 **Feast:** October 28  
@@ -6663,6 +7485,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single heavy iron key resting on a rough stone. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the key on the stone. It is our own design, not a traditional emblem of this saint. He climbed the last of the hill and knelt beside the roadside stone; the key is designed for the apostle sought out when every other door seems shut.
 ## 139. St. Simon the Apostle — Feast: October 28
 
 **Feast:** October 28  
@@ -6710,6 +7538,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a fishing net hung over two posts to dry. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the fishing net. It is our own design, not a traditional emblem of this saint. He strode up from the water's edge across the landing stones with a zealot's energy; the net is designed from the shore he came from.
 ## 140. St. Martin de Porres — Feast: November 3
 
 **Feast:** November 3  
@@ -6757,6 +7591,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a plain straw broom leaning against a door frame. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the broom. It is our own design, not a traditional emblem of this saint. He moved slowly down the row of infirmary beds, checking each one; the broom is designed from the humble work he never thought beneath him.
 ## 141. St. Charles Borromeo — Feast: November 4
 
 **Feast:** November 4  
@@ -6804,6 +7644,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bishop's crozier leaning against cathedral steps. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the crozier on the steps. It is our own design, not a traditional emblem of this saint. He climbed the cathedral steps and took his stand above his city; the crozier is designed from the bishop who stayed with Milan.
 ## 142. St. Nuno of Saint Mary — Feast: November 6
 
 **Feast:** November 6  
@@ -6851,6 +7697,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a sword laid down point-first in the earth's soil. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The laid-down sword — he laid down the sword for prayer after military triumphs (catalog bio).
 ## 143. St. Leo the Great — Feast: November 10
 
 **Feast:** November 10  
@@ -6898,6 +7750,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bound volume, lying closed. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His Tome — the volume of his teaching that guided the Council of Chalcedon (catalog bio).
 ## 144. St. Martin of Tours — Feast: November 11
 
 **Feast:** November 11  
@@ -6945,6 +7803,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, half of a soldier's cloak, draped and folded. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The divided cloak — he cut his cloak for a beggar and discovered he had clothed Christ (catalog bio).
 ## 145. St. Josaphat — Feast: November 12
 
 **Feast:** November 12  
@@ -6992,6 +7856,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small stone bridge joining two banks across dark water. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the little bridge. It is our own design, not a traditional emblem of this saint. He stood at the candle between the two sides he died trying to unite; the bridge is designed from that unity he died for.
 ## 146. St. Frances Xavier Cabrini — Feast: November 13
 
 **Feast:** November 13  
@@ -7039,6 +7909,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small tray bearing a glass medicine bottle. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the medicine tray. It is our own design, not a traditional emblem of this saint. She came briskly down the hospital ward's central aisle and stopped by the first bed; the tray is designed from the hospitals she founded.
 ## 147. St. Stanislaus Kostka — Feast: November 13
 
 **Feast:** November 13  
@@ -7086,6 +7962,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a pilgrim's cloth bundle, tied and resting on the ground. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the pilgrim's bundle. It is our own design, not a traditional emblem of this saint. He walked the road itself, footsore from the miles, and sank to his knees at the roadside halt; the bundle is designed from the young pilgrim's walk to Rome.
 ## 148. St. Albert the Great — Feast: November 15
 
 **Feast:** November 15  
@@ -7133,6 +8015,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a brass astrolabe, its rings and pointer still. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the astrolabe. It is our own design, not a traditional emblem of this saint. The teacher who moved along the lecture tables examining as he went; the instrument is drawn from his recorded study of the natural world.
 ## 149. St. Gertrude the Great — Feast: November 16
 
 **Feast:** November 16  
@@ -7180,6 +8068,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a bound book of her prayers and visions, lying closed. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Her book — her writings glow with intimate love of Jesus (catalog bio).
 ## 150. St. Margaret of Scotland — Feast: November 16
 
 **Feast:** November 16  
@@ -7227,6 +8121,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a ewer and a basin standing together. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the ewer and basin. It is our own design, not a traditional emblem of this saint. The queen who came down the chapel's centre and knelt on the altar step; the ewer and basin are designed from her service of the poor at her own table.
 ## 151. St. Elizabeth of Hungary — Feast: November 17
 
 **Feast:** November 17  
@@ -7274,6 +8174,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a cloth bundle of roses. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The bundle of roses — the roses where the bread she carried to the hungry was hidden (tradition: the legend as recorded in the catalog bio).
 ## 152. St. Rose Philippine Duchesne — Feast: November 18
 
 **Feast:** November 18  
@@ -7321,6 +8227,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a folded shawl draped over the back of a plain chair. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the shawl. It is our own design, not a traditional emblem of this saint. She knelt in the prayer corner in the posture the Native peoples named: the Woman Who Prays Always; the shawl is designed from those long hours of prayer.
 ## 153. St. Raphael Kalinowski — Feast: November 19
 
 **Feast:** November 19  
@@ -7368,6 +8280,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a folded brown scapular. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the brown scapular. It is our own design, not a traditional emblem of this saint. He walked in through the snow to the cabin door and came out of the cold to the table; the scapular is designed from the Carmelite habit he wore after exile.
 ## 154. St. Cecilia — Feast: November 22
 
 **Feast:** November 22  
@@ -7415,6 +8333,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a garland of white flowers laid along a feast table. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the wedding garland. It is our own design, not a traditional emblem of this saint. She stopped at the head of the feast table, her face lifted in the song she sang in her heart; her patronage of musicians is recorded, but no instrument is named, so the garland of her wedding feast is the design.
 ## 155. St. Clement of Rome — Feast: November 23
 
 **Feast:** November 23  
@@ -7462,6 +8386,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a scroll resting half-unrolled, its surface blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His letter to the Corinthians — the letter that pleaded for peace and ordered leadership (catalog bio).
 ## 156. St. Miguel Pro — Feast: November 23
 
 **Feast:** November 23  
@@ -7509,6 +8439,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a flat workman's cap with a pair of round spectacles resting on it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the cap and spectacles. It is our own design, not a traditional emblem of this saint. He slipped in through the side door in one of his disguises; the cap and spectacles are designed from the disguises that carried his hidden ministry.
 ## 157. St. Catherine of Alexandria — Feast: November 25
 
 **Feast:** November 25  
@@ -7556,6 +8492,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a brass armillary sphere, its rings nested one inside another. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the armillary sphere. It is our own design, not a traditional emblem of this saint. She took her stand at the centre of the scholars' semicircle and faced them; the sphere is designed from the learning of Alexandria that she answered.
 ## 158. St. John Damascene — Feast: December 4
 
 **Feast:** December 4  
@@ -7595,6 +8537,12 @@ Animate this painting as one continuous ten-second film, one single unbroken sho
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small framed icon panel in gold relief: the Hodegetria, the Mother of God holding the Christ Child and gesturing toward him. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The Hodegetria panel — the icon that hung in his cell at Mar Saba, before which he prayed (his dossier; the story of his restored hand is tradition and is not shown).
 ## 159. St. Nicholas of Myra — Feast: December 6
 
 **Feast:** December 6  
@@ -7634,6 +8582,12 @@ Animate this painting as one continuous ten-second film, one fixed locked compos
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, three round gold balls resting together, two below and one above. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The three gold balls — the dowry gold Nicholas secretly gave the three daughters (tradition, per his dossier and storyboard).
 ## 160. St. Ambrose of Milan — Feast: December 7
 
 **Feast:** December 7  
@@ -7681,6 +8635,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a woven straw beehive, a skep, with three small bees above it. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the beehive. It is our own design, not a traditional emblem of this saint. His patronage of Milan and beekeepers is recorded in the catalog patronage, though the record names no object; the hive is designed from that patronage.
 ## 161. St. Juan Diego — Feast: December 9
 
 **Feast:** December 9  
@@ -7728,6 +8688,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a coarse woven tilma, folded. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The tilma — the ayate cloak he opened before the bishop to reveal Our Lady's miraculous image (catalog bio).
 ## 162. Our Lady of Guadalupe — Feast: December 12
 
 **Feast:** December 12  
@@ -7775,6 +8741,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a cluster of Castilian roses in full bloom. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The Castilian roses — the roses she filled Juan Diego's tilma with in winter, the sign of the Nican Mopohua account (tradition, per her dossier and the catalog bio).
 ## 163. St. Lucy — Feast: December 13
 
 **Feast:** December 13  
@@ -7822,6 +8794,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate her medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a circlet of small candles, a crown of little flames. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from her story: the candle crown. It is our own design, not a traditional emblem of this saint. The bio records that her name means light and that she is invoked for diseases of the eyes; she walked steadily toward the light without faltering, and the crown of candles is designed from that light.
 ## 164. St. John of the Cross — Feast: December 14
 
 **Feast:** December 14  
@@ -7869,6 +8847,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a single manuscript page, its surface marked with fine lines but no readable words. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The poem page — the poetry he wrote in his prison cell, of the soul's passage through the Dark Night (catalog bio).
 ## 165. St. Stephen — Feast: December 26
 
 **Feast:** December 26  
@@ -7916,6 +8900,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a small pile of rough stones. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** The stones — as stones fell, he prayed for his persecutors and saw heaven opened (catalog bio).
 ## 166. St. John the Apostle — Feast: December 27
 
 **Feast:** December 27  
@@ -7963,6 +8953,12 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 
 ---
 
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, an open book, its pages blank of any readable writing. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** His Gospel — the Gospel steeped in love, from the apostle who rested near the Heart of Jesus at the Last Supper (catalog bio).
 ## 167. St. Thomas Becket — Feast: December 29
 
 **Feast:** December 29  
@@ -8013,6 +9009,9 @@ THE LAWS BIND THIS FILM — they are printed in full at the top of this file, re
 ## Saints grounded by the plain-candle fallback
 
 For the saints below, the record available to this set — the app catalog's own bio and patronage text, the sourced symbol library, and the saints' dossiers — names no specific emblem. Under the grounding law their sign is exactly a plain lit candle, and no emblem was invented for them. Each candle's events are still drawn from that saint's own recorded story and place.
+
+**A note on their medallions (Cris's ruling, Dec 2, 2026).** The candle is these saints' FILM sign, and it stands. Their MEDALLIONS are another matter: a Chi-Rho at the centre of nearly a hundred medallions would repeat without end, so each of these saints has an ORIGINAL emblem created for AmorDei from his own recorded story, written into his entry's MEDALLION PROMPT and fixed in the Created Emblems Register at the end of this document. A created emblem is AmorDei's own devotional artwork, never tradition, and every entry says so plainly.
+
 
 - St. Gregory Nazianzen (January 2)
 - St. Elizabeth Ann Seton (January 4)
@@ -8111,3 +9110,112 @@ For the saints below, the record available to this set — the app catalog's own
 - St. Ambrose of Milan (December 7)
 - St. Lucy (December 13)
 - St. Thomas Becket (December 29)
+
+## MEDALLION PROMPT
+
+Generate his medallion as one still image, square format, after the film — the third deliverable of this saint's package. The settled AmorDei medallion form, exactly as in the app's approved medallions (study the examples in the repo's references folder): a round medallion painted as a painterly OIL PAINTING, matte, with visible brushwork and gentle craquelure, never glossy, smooth or airbrushed. A wide antique gold ring. Set into the ring are EXACTLY 12 round cabochon gems, evenly spaced, ALTERNATING red, blue, red, blue all the way around — six red and six blue, never two of the same colour side by side. Count the gems before delivering: 12, alternating. Inside the ring, a deep warm painted ground, and at its centre, in antique gold relief, a tall archiepiscopal cross with two crossbars, standing upright. The medallion stands centred and fills the square frame, against a warm dark brown-black background in the app's register. No text, no letters, no words, no inscription anywhere on the medallion; no portrait and no face — the emblem alone at the centre.
+
+**Emblem:** Emblem created for AmorDei from his story: the archiepiscopal cross. It is our own design, not a traditional emblem of this saint. He crossed the transept floor without haste and took his stand before the altar steps, facing the altar and not the door; the double-barred cross is designed from his archbishop's staff of Canterbury.
+
+## Created Emblems Register
+
+Every emblem below was created for AmorDei, from the saint's own recorded story, because his record names no emblem. These designs are FIXED: created once, here, and reused identically whenever the app paints these medallions — never redesigned per use. A created emblem is AmorDei's own devotional artwork; it is not a traditional emblem of the saint, and it is never presented as one. Saints not listed here carry documented emblems, named with their sources in their entries.
+
+- **St. Gregory Nazianzen** (January 2) — the three interlaced rings. He came to the ambo mid-sermon and laid both hands on its ledge; the three rings are designed from the Trinity he preached and defended.
+- **St. Elizabeth Ann Seton** (January 4) — the school slate. She moved between the rows of desks and took her place behind the teacher's desk; the slate is designed from her schoolroom.
+- **St. John Neumann** (January 5) — the walking boots. He came walking along the road itself and did not stop until the chapel steps; the boots are designed from the bishop who walked his whole diocese.
+- **St. Hilary of Poitiers** (January 13) — the lamp in the window. He crossed the room slowly like a man who has walked into exile, and sat at the desk; the lamp is designed from the light he kept burning through exile.
+- **St. Anthony of Egypt** (January 17) — the woven basket. The hermit who came out of his cell's low doorway to face the desert night; the basket is drawn from the desert father's handwork.
+- **St. Agnes of Rome** (January 21) — the white lily. A girl who knelt at the bench in prayer and would not be moved; the lily is drawn from the purity her short life is remembered for.
+- **St. Marianne Cope** (January 23) — the hibiscus. She walked the lane from the settlement gate, stopping to look in at a cottage door; the hibiscus is designed from the Hawaiian settlement she served.
+- **St. Titus** (January 26) — the steward's keys. He walked the centre aisle with a steward's eye, straightening one bench as he passed; the keys are designed from the order he was sent to set in the churches.
+- **St. Angela Merici** (January 27) — the school bell. She crossed the schoolroom to stand before the rows of empty desks; the bell is drawn from her teaching of girls.
+- **St. John Bosco** (January 31) — the courtyard ball. He turned one full slow circle looking over the whole oratory courtyard; the ball is designed from the games by which he gathered his boys.
+- **St. Agatha** (February 5) — the veil on the volcanic stone. She stands in her film before her niche in Catania, under Etna; the veil and the volcano's stone are drawn from her city and her martyrdom there.
+- **St. Josephine Bakhita** (February 8) — the broken shackles. She came slowly down the corridor past every closed door and looked back at the open door; the broken shackles are designed from the slavery she was freed from.
+- **St. Scholastica** (February 10) — the dove on the sill. She took her seat across from the empty stool and folded her hands as the first wind shook the window; the dove is designed from the soul her brother saw rise like a dove.
+- **St. Valentine** (February 14) — the two doves. He came to the altar and knelt in prayer for the couples he served; the two doves are designed from those couples.
+- **St. Polycarp of Smyrna** (February 23) — the chair and the firewood. The old man who came to stand beside his chair, straight as a young man; the firewood is designed from the pyre prepared for the bishop of Smyrna who would not curse his Lord.
+- **St. David of Wales** (March 1) — the leeks. The Welsh monk who came through his cell's low door to pray at the window; the leek is designed from his Wales.
+- **St. Katharine Drexel** (March 3) — the school desk. She moved down the aisle between the new desks of the school her fortune built; the desk is designed from the schools she founded with that fortune.
+- **St. Casimir** (March 4) — the crown set aside. A prince who closed the chapel door on the court behind him and knelt at the prie-dieu; the crown is the one he set aside for prayer.
+- **St. Louise de Marillac** (March 15) — the cornette. She stooped to the basket at the poor family's door before knocking; the cornette is designed from the sisters she gathered for that service.
+- **St. Cuthbert of Lindisfarne** (March 20) — the rowing boat. He came along the shore from his hermitage and stood looking out to sea; the boat is designed from the island hermit's crossings.
+- **St. Toribio of Mogrovejo** (March 23) — the travelling hat. He came down the mountain path staffless and footsore and climbed the church steps; the hat is designed from the bishop who walked his vast diocese on foot.
+- **St. Margaret Clitherow** (March 25) — the hidden door. She bolted her own front door and carried her ordinary steps up to the upper room; the hidden door is designed from the priests she sheltered in her house.
+- **St. Pedro Calungsod** (April 2) — the conch shell. The teenager who came along the beach and stood between the candle and the open shore, facing outward; the shell is designed from that shore where he witnessed.
+- **St. Gemma Galgani** (April 11) — the crown of thorns. She knelt at the chair by the bed in her sickroom, moving like someone in pain; the crown is designed from the suffering she bore in that room.
+- **St. Expeditus** (April 19) — the sundial. The soldier who walked in at a brisk pace without a single pause, already facing the way onward; the sundial is designed from his urgency, his refusal to put off until tomorrow.
+- **St. Zita** (April 27) — the copper pot. She came in through the back door and set one vessel to rights on the kitchen table; the pot is designed from the household work she sanctified.
+- **St. Gianna Beretta Molla** (April 28) — the stethoscope. She crossed her clinic at a working mother's brisk pace and gave the room her complete attention; the instrument is designed from her work as a doctor.
+- **St. Athanasius** (May 2) — the anchor. An exile who came home again through the ajar door, five times exiled from his see of Alexandria; the anchor is designed from those sea journeys of exile and return.
+- **St. Philip the Apostle** (May 3) — the basket of loaves. He stopped beside the candle and turned back with one hand raised in invitation; the loaves are designed from his question at the feeding of the crowd, and his invitation to come and see.
+- **St. Augustine of Canterbury** (May 27) — the foundation stone. Sent by Gregory the Great to the Anglo-Saxons, he knelt on new ground at Canterbury; the stone is designed from the first ground of that mission.
+- **St. Paul VI** (May 29) — the two chairs. The bio names his guidance of the Church through Vatican II's conclusion; he stood at the lectern facing the empty seats, and the two facing chairs are designed from the dialogue he opened.
+- **St. Barnabas** (June 11) — the emptied purse. The bio names his encouragement, the land he sold and gave away, and his missions; the emptied purse is designed from the gift he made of his own field.
+- **St. Aloysius Gonzaga** (June 21) — the folded cloth. He walked in carrying a folded cloth over one arm to the plague bedside; the bio records his service of plague victims and his patronage of youth and purity.
+- **St. John Fisher** (June 22) — the ring on the book. The bio names his learning, his refusal of Henry VIII's divorce, and his martyrdom; the ring on the book is designed from the bishop scholar who would not bend.
+- **St. John the Baptist** (June 24) — the camel-hair cloak. He came out of the wilderness and pointed past himself, down the path, to the Lamb of God; the rough cloak is designed from his wilderness dress.
+- **St. Irenaeus of Lyons** (June 28) — the two cords in one rope. He laid his hand on the Scripture codex; the bio names his holding Scripture and Tradition together, and the twisted cords are designed from that holding.
+- **St. Junípero Serra** (July 1) — the little mission church. The bio names the California missions he founded and the vast distances he travelled despite pain, favouring one leg; the little church is designed from those missions.
+- **St. Thomas the Apostle** (July 3) — the carpenter's square. He stood before the candle with one hand half raised, as if still asking to see; the square is designed from the builder's measure, for the apostle who asked for proof and then believed.
+- **St. Elizabeth of Portugal** (July 4) — the crossed olive branches. The bio names her peacemaking between warring relatives; the crossed branches are designed from the peace she made.
+- **St. Maria Goretti** (July 6) — the folded white dress. The bio names her martyrdom and her deathbed forgiveness of her attacker; the folded dress is designed from the purity she kept and the forgiveness she gave.
+- **St. Augustine Zhao Rong** (July 9) — the helmet and the stole. His journey was from soldier escort to priest, and in his film the laid-down sword is left behind him; the helmet beside the stole tells that journey.
+- **St. Kateri Tekakwitha** (July 14) — the ring of stones. She knelt at the ring of stones in the clearing between the pines; the bio names her conversion and her patronage of ecology and Native peoples, and the ring is taken from her own place of prayer.
+- **St. Bonaventure** (July 15) — the cardinal's galero. The Seraphic Doctor who stood reading at the lectern and mapped the soul's journey to God; the galero is designed from the cardinal's hat he received.
+- **St. Charbel Makhlouf** (July 24) — the rolled prayer mat. He knelt on the mat in his cell; the bio names only his hidden life of silence, the Eucharist and poverty, and the mat is drawn from that poverty.
+- **St. Anne** (July 26) — the waiting cradle. The bio names her motherhood of Mary and her invocation by those who wait for children; the empty cradle is designed from that long waiting.
+- **St. Joachim** (July 26) — the grapes above the bench. The bio names his fatherhood of Mary, faithful fatherhood and patient hope; he rested his hand on the courtyard bench, and the grapes are designed from the fruit that came of that patience.
+- **St. Martha** (July 29) — the jug and towel. She crossed the serving room and stopped with her hands finally still at her sides; the jug and towel are the tools of her service, designed from the work she laid down.
+- **St. Alphonsus Liguori** (August 1) — the confessional grille. He paused at the candle as a confessor pauses for a penitent, and knelt despite his age; the grille is drawn from his life in the confessional.
+- **St. John Vianney** (August 4) — the hourglass. He took his stand facing the door, available as he was for sixteen hours a day; the hourglass is designed from those hours given to penitents.
+- **St. Dominic** (August 8) — the sandals at the threshold. He walked in barefoot off the road and shook the dust at the threshold before preaching; the sandals are designed from the preacher's road.
+- **Bl. Franz Jägerstätter** (August 9) — the raised open hand. The hand is the one he would not lift to swear the oath demanded of him; a farmer of St. Radegund, he faced the crowd's demand and refused.
+- **St. Lawrence** (August 10) — the open chest. He ran his hand along the store-room's empty shelf and turned to present his treasure; the empty chest is designed from the treasure he gave away to the poor.
+- **St. Philomena** (August 11) — the violets. The girl who walked the catacomb passage and stopped before the niche, facing outward toward those who seek her; the violets are designed from the flowers left at such a tomb.
+- **St. Maximilian Kolbe** (August 14) — the tin bowl. He took his place in the spot he chose for another man, standing calmly in it; his recorded patronage is of prisoners and sacrifice, and the bowl is designed from that place he took.
+- **St. Bernard of Clairvaux** (August 20) — the quill. He crossed to the chapter-room desk as if to write, then folded his hands instead; the quill is drawn from the writings of Clairvaux's abbot.
+- **St. Bartholomew the Apostle** (August 24) — the fig branch. An apostle who came off the far road without hesitation; the fig branch is designed from Nathanael's moment under the fig tree, the name tradition gives him.
+- **St. Aidan of Lindisfarne** (August 31) — the lantern on the causeway. He came up from the Lindisfarne causeway and left the door open behind him for the next traveller; the lantern is for the road he kept open to others.
+- **St. Gregory the Great** (September 3) — the tiara on the lowest step. He inclined his head at the altar and took the lowest place, the servant of the servants of God; the tiara is designed from the papacy he laid low.
+- **St. Teresa of Calcutta** (September 5) — the folded sari cloth. Her own candle is her film's sign, a candle and not an emblem; the cloth is designed from the white sari with three blue stripes her sisters wear, named in her entry's own description of her.
+- **St. Peter Claver** (September 9) — the chain and the loaf. He crossed quickly from the harbour door and dropped to one knee at the level of those he served; the chain is the ships' chain, and the loaf the comfort he carried aboard.
+- **St. Nicholas of Tolentino** (September 10) — the star. He made his way stall by stall to begin the night's prayer; the star is designed from the night watch he kept in prayer for others.
+- **St. John Chrysostom** (September 13) — the eagle lectern. He ascended toward the ambo and stood facing the empty church as if to preach once more; the lectern is designed from the preaching that named him golden-mouthed.
+- **St. Cyprian of Carthage** (September 16) — the bishop's chair. He stood beside the candle with a bishop's calm, facing the door his flock would enter; the cathedra is designed from his see at Carthage.
+- **St. Hildegard of Bingen** (September 17) — the green branch. She stood at the abbey worktable listening toward the window; the branch is designed from the greening life, the viriditas, that fills her writings.
+- **St. Robert Bellarmine** (September 17) — the red biretta. He set his chair straight as he passed and sat down with his hands folded; the biretta is designed from the cardinal and teacher at his desk.
+- **St. Thérèse Couderc** (September 26) — the plainest chair. She crossed quietly and took the plainest chair, content to be overlooked; the chair is the one she chose, designed from her hidden humility.
+- **Sts. Cosmas and Damian** (September 26) — the two medicine jars. The twin brothers who took their places together at the treatment table; the paired jars are designed from their shared work as physicians.
+- **St. Vincent de Paul** (September 27) — the row of bowls. He walked the length of the long table and stood at its head with a father's eye; the bowls are designed from the poor who were fed at his tables.
+- **St. Lorenzo Ruiz** (September 28) — the palm frond. The young father who stood in his cell ready to answer again; the palm is designed from the martyr's crown he won so far from home.
+- **St. Wenceslaus** (September 28) — the bound firewood. He crossed the dark floor and knelt below the altar step; the firewood is designed from the fuel carried through the snow to the poor man's door.
+- **St. Gabriel the Archangel** (September 29) — the herald's trumpet. The messenger who took his stand with his announcement ready; the trumpet is designed from the archangel's errand of announcement.
+- **St. Michael the Archangel** (September 29) — the shield. He strode across the height at a commander's pace and planted himself facing outward over the dark, on guard; the shield is designed from the archangel's guard.
+- **St. Raphael the Archangel** (September 29) — the fish on the stone. He sat down at the resting place as one who journeys with you, at a travelling companion's pace; the fish is designed from the journey he made beside Tobias.
+- **St. Theodore Guérin** (October 3) — the axe. She crossed between the benches of her schoolhouse and stood looking over her school; the axe is designed from the frontier woods her school was cleared from.
+- **St. Bruno** (October 6) — the skull. He closed his cell door softly and stood in the prayer corner; the skull is the Carthusian cell's memento mori, drawn from his hidden life of silence.
+- **St. John XXIII** (October 11) — the open window. He ambled down the aisle smiling at the empty seats; the open window is designed from the pope who opened the Church's windows and called her council.
+- **St. Edward the Confessor** (October 13) — the trowel and plumb line. He crossed the nave of his unfinished abbey and laid a hand on its first column; the mason's tools are designed from the abbey he was building.
+- **St. Hedwig of Silesia** (October 16) — the alms basket. She crossed the cloister walkway to stand beside the alms table; the basket is designed from the alms she gave.
+- **St. Isaac Jogues** (October 19) — the snowshoes. He came out of the tree line and stopped before the cabin window, returned to the mission that maimed him; the snowshoes are designed from his winter journeys in that mission country.
+- **St. Laura Montoya** (October 21) — the hammock. She took her place at the teacher's desk in the schoolroom; the hammock is designed from the jungle missions of Colombia where she taught.
+- **St. John Paul II** (October 22) — the globe. He crossed the square from the basilica side and turned to face the square he so often filled; the globe is designed from the pope who carried his ministry to the whole world.
+- **St. Jude Thaddeus** (October 28) — the key on the stone. He climbed the last of the hill and knelt beside the roadside stone; the key is designed for the apostle sought out when every other door seems shut.
+- **St. Simon the Apostle** (October 28) — the fishing net. He strode up from the water's edge across the landing stones with a zealot's energy; the net is designed from the shore he came from.
+- **St. Martin de Porres** (November 3) — the broom. He moved slowly down the row of infirmary beds, checking each one; the broom is designed from the humble work he never thought beneath him.
+- **St. Charles Borromeo** (November 4) — the crozier on the steps. He climbed the cathedral steps and took his stand above his city; the crozier is designed from the bishop who stayed with Milan.
+- **St. Josaphat** (November 12) — the little bridge. He stood at the candle between the two sides he died trying to unite; the bridge is designed from that unity he died for.
+- **St. Frances Xavier Cabrini** (November 13) — the medicine tray. She came briskly down the hospital ward's central aisle and stopped by the first bed; the tray is designed from the hospitals she founded.
+- **St. Stanislaus Kostka** (November 13) — the pilgrim's bundle. He walked the road itself, footsore from the miles, and sank to his knees at the roadside halt; the bundle is designed from the young pilgrim's walk to Rome.
+- **St. Albert the Great** (November 15) — the astrolabe. The teacher who moved along the lecture tables examining as he went; the instrument is drawn from his recorded study of the natural world.
+- **St. Margaret of Scotland** (November 16) — the ewer and basin. The queen who came down the chapel's centre and knelt on the altar step; the ewer and basin are designed from her service of the poor at her own table.
+- **St. Rose Philippine Duchesne** (November 18) — the shawl. She knelt in the prayer corner in the posture the Native peoples named: the Woman Who Prays Always; the shawl is designed from those long hours of prayer.
+- **St. Raphael Kalinowski** (November 19) — the brown scapular. He walked in through the snow to the cabin door and came out of the cold to the table; the scapular is designed from the Carmelite habit he wore after exile.
+- **St. Cecilia** (November 22) — the wedding garland. She stopped at the head of the feast table, her face lifted in the song she sang in her heart; her patronage of musicians is recorded, but no instrument is named, so the garland of her wedding feast is the design.
+- **St. Miguel Pro** (November 23) — the cap and spectacles. He slipped in through the side door in one of his disguises; the cap and spectacles are designed from the disguises that carried his hidden ministry.
+- **St. Catherine of Alexandria** (November 25) — the armillary sphere. She took her stand at the centre of the scholars' semicircle and faced them; the sphere is designed from the learning of Alexandria that she answered.
+- **St. Ambrose of Milan** (December 7) — the beehive. His patronage of Milan and beekeepers is recorded in the catalog patronage, though the record names no object; the hive is designed from that patronage.
+- **St. Lucy** (December 13) — the candle crown. The bio records that her name means light and that she is invoked for diseases of the eyes; she walked steadily toward the light without faltering, and the crown of candles is designed from that light.
+- **St. Thomas Becket** (December 29) — the archiepiscopal cross. He crossed the transept floor without haste and took his stand before the altar steps, facing the altar and not the door; the double-barred cross is designed from his archbishop's staff of Canterbury.

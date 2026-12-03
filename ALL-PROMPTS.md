@@ -204,6 +204,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A stone hospice courtyard in fourth-century Cappadocia at night, its arched doorways dark, one long refectory table bare under a single hanging lamp bracket. In the frame stands the sign: a bound codex of his monastic Rule, standing open on a wooden lectern — the sign of St. Basil the Great. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -256,6 +266,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -310,6 +330,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A bare early American schoolroom at night, rows of small wooden desks and one taller teacher's desk, a cold stove in the corner, tall windows black against the dark. In the frame stands the sign: a plain lit candle — the sign of St. Elizabeth Ann Seton. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -362,6 +392,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -416,6 +456,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The entrance hall of a Montreal college at night, one heavy wooden door with an iron handle, a porter's small stool and a bare corridor stretching away into dark. In the frame stands the sign: the heavy wooden college door he kept as doorkeeper for forty years, standing ajar with warm light behind it — the sign of St. André Bessette. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -468,6 +518,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -522,6 +582,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The Egyptian desert at night outside a small rock-cut cell, sand and stone in every direction, the cell's low doorway a black mouth in the cliff. In the frame stands the sign: a plain lit candle — the sign of St. Anthony of Egypt. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -574,6 +644,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -628,6 +708,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A small Roman chamber of the early fourth century at night, a stone bench, a barred window high in the wall, the door barred from outside. In the frame stands the sign: a plain lit candle — the sign of St. Agnes of Rome. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -680,6 +770,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -734,6 +834,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A first-century house-church room in Ephesus at night, low benches around the walls, a reading stand at its center, scrolls shelved in a niche. In the frame stands the sign: a rolled letter scroll, standing upright in a clay jar on the reading stand — the sign of St. Timothy. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -786,6 +896,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -840,6 +960,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A sixteenth-century Italian schoolroom for girls at night, small desks in neat rows, a tall window, a crucifix-shaped shadow of bare wall where the light has not reached. In the frame stands the sign: a plain lit candle — the sign of St. Angela Merici. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -892,6 +1022,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -946,6 +1086,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A nineteenth-century Turin oratory courtyard at night, part school, part playground, part church: a schoolroom door, an open yard with a ball resting against a wall, and a small chapel front, all in darkness. In the frame stands the sign: a plain lit candle — the sign of St. John Bosco. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -998,6 +1148,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1052,6 +1212,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A fourth-century church in Sebastea at night, a bare altar, two candle stands flanking it, the nave empty and cold. In the frame stands the sign: two tall candles crossed against each other in an X, bound at the crossing, standing on the altar steps — the sign of St. Blaise. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1104,6 +1274,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1158,6 +1338,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The hill of Nagasaki in 1597 at night, a row of empty crosses planted along its crest, the harbor and the dark sea far below. In the frame stands the sign: a plain wooden cross, planted upright in the hilltop earth — the sign of St. Paul Miki. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1210,6 +1400,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1264,6 +1464,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A sixth-century monastery guest room in Italy at night, a plain table with two stools, a window giving on a dark hillside, a brother's cloak already gone from its peg. In the frame stands the sign: a plain lit candle — the sign of St. Scholastica. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1316,6 +1526,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1370,6 +1590,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The church of Smyrna in the second century at night, low stone benches, a bishop's chair at the front, an oil lamp bracket cold and unlit. In the frame stands the sign: a plain lit candle — the sign of St. Polycarp of Smyrna. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1422,6 +1652,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1476,6 +1716,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A newly built mission schoolroom in the American West at night, fresh pine desks in rows, a blackboard still clean, the smell of new wood, no pupil yet enrolled. In the frame stands the sign: a plain lit candle — the sign of St. Katharine Drexel. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1528,6 +1778,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1582,6 +1842,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A prison cell in Carthage in 203 AD at night, stone walls, a straw pallet, a small high window, chains' shadows on the floor, and one corner where a prisoner may write. In the frame stands the sign: her prison diary, a small bound writing tablet lying open in the cell's writing corner — the sign of St. Perpetua. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1634,6 +1904,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1688,6 +1968,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The shore of Lindisfarne at night, a hermit's stone cell above the tide line, the sea dark and moving, gulls asleep, the mainland a black line far off. In the frame stands the sign: a plain lit candle — the sign of St. Cuthbert of Lindisfarne. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1740,6 +2030,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1794,6 +2094,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A small hospital chapel in San Salvador in 1980 at night, a plain altar with a bare cross, a few chairs, the door to the corridor closed. In the frame stands the sign: a plain chalice standing on the altar cloth — the sign of St. Oscar Romero. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1846,6 +2156,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -1900,6 +2220,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The shore of Guam in 1672 at dusk-dark, palm shadows, a small mission chapel of wood and thatch above the beach, the Pacific dark beyond the sand. In the frame stands the sign: a plain lit candle — the sign of St. Pedro Calungsod. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -1952,6 +2282,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2006,6 +2346,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A small sickroom in Lucca in the early twentieth century at night, a narrow bed, a chair, a small table, the window shuttered against the street. In the frame stands the sign: a plain lit candle — the sign of St. Gemma Galgani. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2058,6 +2408,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2112,6 +2472,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An eleventh-century Benedictine cloister study at Canterbury at night, a sloped writing desk, a window onto the dark cloister garth, shelves in shadow. In the frame stands the sign: an open manuscript on the writing desk, its page half-filled with careful script — the sign of St. Anselm of Canterbury. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2164,6 +2534,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2218,6 +2598,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A first-century room in Alexandria at night, a low writing table, papyrus sheets weighted with a stone, the harbor's dark beyond a shuttered window. In the frame stands the sign: a papyrus scroll of the Gospel, half-unrolled across the writing table — the sign of St. Mark the Evangelist. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2270,6 +2660,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2324,6 +2724,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A small Italian pediatric clinic of the mid-twentieth century at night, an examination table, a desk with a child's chair beside it, family photographs' frames dark on the wall. In the frame stands the sign: a plain lit candle — the sign of St. Gianna Beretta Molla. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2376,6 +2786,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2430,6 +2850,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The empty chapel of a Servite priory at night, stone walls in warm shadow, a single crucifix standing before the altar step and nothing else lit. In the frame stands the sign: a plain wooden crucifix standing upright on the altar step — the sign of St. Peregrine Laziosi. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2482,6 +2912,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2536,6 +2976,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty upper room in Jerusalem at night, a low table in the middle, the city's dark rooftops beyond a small window. In the frame stands the sign: an unrolled parchment letter lying open on the low table, its lines of writing catching the dark — the sign of St. James the Less. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2588,6 +3038,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2642,6 +3102,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The empty yard of a Roman watch post at night, a stone doorway behind, the ground swept bare, everything waiting for an alarm that has not come. In the frame stands the sign: a wooden bucket brimming with water, standing ready by the doorway — the sign of St. Florian. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2694,6 +3164,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2748,6 +3228,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The empty upper room where the Eleven prayed after the Ascension, night outside the lattice, a low table waiting in the middle of the floor. In the frame stands the sign: a pair of casting lots, two small marked stones, resting in a shallow clay bowl on the table — the sign of St. Matthias the Apostle. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2800,6 +3290,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2854,6 +3354,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty stone cell of a Northumbrian monastery at night, one sloped writing desk, bare walls, the whole of a life spent in a single room. In the frame stands the sign: an open manuscript on the sloped desk, its ruled lines filled with careful writing — the sign of St. Bede the Venerable. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -2906,6 +3416,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -2960,6 +3480,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty shore of an unfamiliar land at night, wet sand and shingle, sea moving in the darkness, strange grass on the bank above. In the frame stands the sign: a plain lit candle — the sign of St. Augustine of Canterbury. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3012,6 +3542,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3066,6 +3606,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty field outside Orléans at night, trampled grass under a black sky, the camp long gone and the city walls a dark line far off. In the frame stands the sign: her white banner on a tall lance, planted upright in the field — the sign of St. Joan of Arc. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3118,6 +3668,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3172,6 +3732,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty courtyard of the Ugandan royal court at night, packed earth, the king's hall a dark shape behind, everything silent before dawn. In the frame stands the sign: a clay bowl of clear baptismal water standing on the courtyard earth — the sign of St. Charles Lwanga. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3224,6 +3794,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3278,6 +3858,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty open road at night under a passing storm, a low wayside altar stone beside it, rain-wet earth, lightning moving off beyond the hills. In the frame stands the sign: a monstrance holding the Host, standing on the wayside altar stone — the sign of St. Norbert. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3330,6 +3920,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3384,6 +3984,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty stone church in Syria at night, bare walls in darkness, nothing in the space but the instrument standing where the singers would gather. In the frame stands the sign: a small harp standing upright on the church floor, its strings catching the dark — the sign of St. Ephrem the Syrian. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3436,6 +4046,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3490,6 +4110,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty sickroom at night, a narrow bed with a plain blanket, a basin and folded cloths laid ready on a stool, the air of a place where someone is being nursed. In the frame stands the sign: a plain lit candle — the sign of St. Aloysius Gonzaga. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3542,6 +4172,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3596,6 +4236,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty wilderness at night, dry stones and scrub under a black sky, a path crossing the waste, a river's dark sheen moving far beyond. In the frame stands the sign: a plain lit candle — the sign of St. John the Baptist. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3648,6 +4298,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3702,6 +4362,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty church library in Lyons at night, shelves lost in darkness, one reading table with two bound codices lying side by side on it. In the frame stands the sign: a plain lit candle — the sign of St. Irenaeus of Lyons. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3754,6 +4424,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3808,6 +4488,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The empty courtyard corridor of a California mission at night, a row of arches in darkness, the church door at the far end, packed earth underfoot. In the frame stands the sign: a plain lit candle — the sign of St. Junípero Serra. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3860,6 +4550,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -3914,6 +4614,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty royal hall in Portugal at night, a long table in darkness with two chairs facing each other across it, banners still on the walls. In the frame stands the sign: a plain lit candle — the sign of St. Elizabeth of Portugal. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -3966,6 +4676,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4020,6 +4740,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty Italian farmhouse room at night, a small bed against the wall, a chair beside it, the door closed on the dark fields outside. In the frame stands the sign: a plain lit candle — the sign of St. Maria Goretti. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4072,6 +4802,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4126,6 +4866,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty forest clearing in Mohawk country at night, tall pines standing black around a ring of stones, the ground soft with needles. In the frame stands the sign: a plain lit candle — the sign of St. Kateri Tekakwitha. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4178,6 +4928,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4232,6 +4992,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty garden at night outside a rock-cut tomb, the tomb's round stone still sealing its mouth, first light not yet come, dew on the paths. In the frame stands the sign: the great round stone of the empty tomb, standing rolled away from the tomb's dark opening — the sign of St. Mary Magdalene. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4284,6 +5054,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4338,6 +5118,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty stone hermit's cell in the Lebanese mountains at night, a prayer mat on the floor, bare walls, nothing else in the room at all. In the frame stands the sign: a plain lit candle — the sign of St. Charbel Makhlouf. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4390,6 +5180,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4444,6 +5244,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty river ford at night, black water sliding between dark banks, stepping stones hidden under the current, no road sign but the crossing itself. In the frame stands the sign: a tall traveler's staff planted upright in the middle of the ford, standing in the moving water — the sign of St. Christopher. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4496,6 +5306,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4550,6 +5370,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. An empty family home at night, a wooden table at its center, one window open to the dark, the rooms around it quiet and kept. In the frame stands the sign: a plain lit candle — the sign of St. Anne. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4602,6 +5432,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4656,6 +5496,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The serving room of her home at Bethany, swept and set for a guest, lamplight not yet lit and the doorway open to the evening road. In the frame stands the sign: a plain lit candle — the sign of St. Martha. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4708,6 +5558,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4762,6 +5622,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A Neapolitan lawyer's chamber emptied of its briefs, the desk bare where a lost case ended one life and a priest's began. In the frame stands the sign: a plain lit candle — the sign of St. Alphonsus Liguori. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4814,6 +5684,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4868,6 +5748,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A bare roadside chapel on a European preaching road, its stone floor dusty from the road he walked barefoot. In the frame stands the sign: a plain lit candle — the sign of St. Dominic. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -4920,6 +5810,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -4974,6 +5874,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A bare Carmelite cell, its desk and chair emptied of her philosophy books, darkness pressing at the small window in the years before Auschwitz. In the frame stands the sign: a plain wooden cross, standing on the cell desk — the sign of St. Edith Stein. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5026,6 +5936,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5080,6 +6000,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. Her convent at Assisi under threat of invasion, the chapel dark and still, the Blessed Sacrament reserved in its place of keeping. In the frame stands the sign: the Blessed Sacrament in a plain monstrance, raised in its place in the dark chapel — the sign of St. Clare of Assisi. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5132,6 +6062,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5186,6 +6126,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A bare prison cell at Auschwitz, its walls and floor emptied of everything, the place where he volunteered to die in a stranger's stead. In the frame stands the sign: a plain lit candle — the sign of St. Maximilian Kolbe. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5238,6 +6188,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5292,6 +6252,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A French mission chapel prepared for the forming of priests, its altar bare in the dark, in the century when he taught that the heart is where holiness begins. In the frame stands the sign: a carved heart, standing on a plain wooden block before the altar — the sign of St. John Eudes. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5344,6 +6314,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5398,6 +6378,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The small room she built in her family's Lima home to nurse the destitute, its pallet emptied, in the garden city of the first saint of the Americas. In the frame stands the sign: a single rose, standing in a plain clay cup on the room's ledge — the sign of St. Rose of Lima. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5450,6 +6440,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5504,6 +6504,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A Roman stage emptied after the performance, its boards bare in the dark, where a mock baptism in tradition's telling became a real conversion. In the frame stands the sign: a plain bowl of water, set centre stage on the bare boards — the sign of St. Genesius of Rome. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5556,6 +6566,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5610,6 +6630,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A Lindisfarne shore room at low tide, its door open to the Northumbrian roads he walked rather than rode, the island causeway dark behind him. In the frame stands the sign: a plain lit candle — the sign of St. Aidan of Lindisfarne. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5662,6 +6692,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5716,6 +6756,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. Her bare room at the Mother House in Calcutta at night, whitewashed walls in warm shadow, a narrow shuttered window, almost nothing in it but a plain wooden shelf. In the frame stands the sign: one plain short thick white candle, slightly uneven and burned down partway, standing on the plain wooden shelf — the sign of St. Teresa of Calcutta. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5768,6 +6818,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5822,6 +6882,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A friary chapel in Tolentino in the night hours, its stalls emptied, where he spent nights in prayer for the Holy Souls. In the frame stands the sign: a plain lit candle — the sign of St. Nicholas of Tolentino. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5874,6 +6944,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -5928,6 +7008,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A bishop's room in Carthage in a time of persecution, its table emptied of letters, the African Church waiting on his pastoral word about forgiveness. In the frame stands the sign: a plain lit candle — the sign of St. Cyprian of Carthage. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -5980,6 +7070,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6034,6 +7134,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A Jesuit study in Rome in the Reformation debates, its desk emptied of controversial writings, the systematic theology of an age waiting in the dark. In the frame stands the sign: a plain lit candle — the sign of St. Robert Bellarmine. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6086,6 +7196,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6140,6 +7260,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. His tax booth by the road in Capernaum, emptied of its accounts at the moment of his calling, the road where Jesus passed running by in the dark. In the frame stands the sign: his Gospel, a bound book resting open on the tax booth's table — the sign of St. Matthew the Apostle. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6192,6 +7322,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6246,6 +7386,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A physician's room in the ancient East, its treatment table emptied and its fee bowl turned over, care given without charge in the dark before the next patient. In the frame stands the sign: a plain lit candle — the sign of Sts. Cosmas and Damian. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6298,6 +7448,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6352,6 +7512,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A persecution cell in Japan, its floor emptied, in the land where the young Filipino father and calligrapher was captured and martyred. In the frame stands the sign: a plain lit candle — the sign of St. Lorenzo Ruiz. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6404,6 +7574,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6458,6 +7638,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A quiet house room in Nazareth in the moment before the Annunciation, its doorway standing open in the dark, history about to change on a messenger's words. In the frame stands the sign: a plain lit candle — the sign of St. Gabriel the Archangel. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6510,6 +7700,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6564,6 +7764,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A roadside resting place on Tobias's journey, its packs set down and emptied for the night, the road of the Book of Tobit running on in the dark. In the frame stands the sign: a plain lit candle — the sign of St. Raphael the Archangel. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6616,6 +7826,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6670,6 +7890,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A log schoolhouse in the Indiana wilderness, its benches emptied and its stove cold, built by the Sisters of Providence through illness and opposition. In the frame stands the sign: a plain lit candle — the sign of St. Theodore Guérin. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6722,6 +7952,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6776,6 +8016,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A chapel on the eve of Lepanto, October 7, 1571, its altar bare in the dark, where Christians were asked to pray the Rosary before the battle. In the frame stands the sign: a rosary, its beads looped in a full circle on the chapel's altar step — the sign of Our Lady of the Rosary. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6828,6 +8078,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6882,6 +8142,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The dark interior of a small Italian parish church, a bare altar waiting in shadow where the miracles he catalogued were honored. In the frame stands the sign: The Eucharist: a single white host resting on the altar, at first only a pale disc in the dark — the sign of St. Carlo Acutis. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -6934,6 +8204,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -6988,6 +8268,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The stone cloister of a Silesian monastery she founded, an empty alms table set along the dark walkway for the poor. In the frame stands the sign: a plain lit candle — the sign of St. Hedwig of Silesia. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7040,6 +8330,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7094,6 +8394,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The dark road to Rome at a halt for the night, a stone milestone at the roadside and open country beyond. In the frame stands the sign: A sheaf of ripe wheat standing at the roadside, its heads dark against the night — the sign of St. Ignatius of Antioch. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7146,6 +8456,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7200,6 +8520,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark North American forest clearing at a mission post, a rough log cabin standing black among the trees. In the frame stands the sign: a plain lit candle — the sign of St. Isaac Jogues. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7252,6 +8582,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7306,6 +8646,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A simple mission schoolroom in Colombia, rough wooden desks in rows facing an empty teacher's place in the dark. In the frame stands the sign: a plain lit candle — the sign of St. Laura Montoya. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7358,6 +8708,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7412,6 +8772,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark mission print room, a heavy printing press standing idle among stacked paper in the shadow. In the frame stands the sign: A freshly printed page from his press, one sheet of evangelizing print lying on the press bed — the sign of St. Anthony Mary Claret. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7464,6 +8834,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7518,6 +8898,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark shoreline landing in a far land, wet stones and a beached boat's shadow at the water's edge. In the frame stands the sign: a plain lit candle — the sign of St. Simon the Apostle. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7570,6 +8960,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7624,6 +9024,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark plague-quiet street in Milan below the cathedral, shuttered houses and an empty processional way. In the frame stands the sign: a plain lit candle — the sign of St. Charles Borromeo. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7676,6 +9086,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7730,6 +9150,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark Roman basilica, a reading stand at its center and the seats of a council lost in shadow around it. In the frame stands the sign: His Tome: the bound volume of his teaching, closed on the reading stand — the sign of St. Leo the Great. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7782,6 +9212,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7836,6 +9276,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark church in seventeenth-century Poland-Lithuania, its nave divided in shadow between two traditions, East and West. In the frame stands the sign: a plain lit candle — the sign of St. Josaphat. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7888,6 +9338,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -7942,6 +9402,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The dark road from Vienna toward Rome, open country at night and the long miles falling away behind a roadside halt. In the frame stands the sign: a plain lit candle — the sign of St. Stanislaus Kostka. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -7994,6 +9464,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8048,6 +9528,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark Benedictine convent chapel, a lectern standing before the empty choir where the sisters sang the hours. In the frame stands the sign: Her writings: a bound book of her prayers and visions, resting on the lectern — the sign of St. Gertrude the Great. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8100,6 +9590,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8154,6 +9654,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The dark road below the Wartburg castle, a roadside stone where she used to pause on her errands of mercy to the hungry. In the frame stands the sign: A cloth bundle of roses resting on the roadside stone, roses where bread was hidden (tradition: the bread she carried to the hungry turned to roses, per the legend in the catalog bio) — the sign of St. Elizabeth of Hungary. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8206,6 +9716,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8260,6 +9780,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark Siberian exile cabin in deep snow, one small window and a rough table under a low roof. In the frame stands the sign: a plain lit candle — the sign of St. Raphael Kalinowski. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8312,6 +9842,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8366,6 +9906,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The dark assembly room of the church at Corinth, benches in rows facing the place where letters from Rome were read aloud. In the frame stands the sign: His letter to the Corinthians: a written scroll resting on the reading table — the sign of St. Clement of Rome. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8418,6 +9968,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8472,6 +10032,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark hall of scholars in Alexandria, seats arranged in a semicircle for disputation, all of them empty. In the frame stands the sign: a plain lit candle — the sign of St. Catherine of Alexandria. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8502,7 +10072,7 @@ Generate her medallion as one still image, square format, after the film — the
 
 **Feast:** December 4  
 **Sign:** The painted Hodegetria icon panel hanging on his cell wall, with one unlit bronze vigil lamp standing before it.  
-**Entrance mechanic:** The icon is already there: the lamp catches on its own in the last stretch of darkness, its light travels up the panel in a wake, and John enters from the cell doorway to stand before the icon as a portrait in the manner of a painted icon.  
+**Entrance mechanic:** The icon is already there: the lamp catches small in the last stretch of darkness, the panel wakes from inside its own gold in steps, and John enters during the wake to stand beneath the icon as the wake peaks, a portrait in the manner of a painted icon.  
 **Grounding:** dossier research-john-damascene.md: the Hodegetria panel in his cell at Mar Saba, the lamp before it; the story of his restored hand is tradition and is NOT staged, and the panel carries no silver hand.
 
 ## THE LAWS — RE-READ BEFORE THIS SAINT, EVERY TIME, NO EXCEPTIONS
@@ -8525,18 +10095,41 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
+## WHAT WENT WRONG IN THE FIRST GROK TAKE — READ BEFORE GENERATING
+
+Grok's first take of this entrance (Dec 2, 2026) failed as AI slop. Its mistakes, named so they are not repeated:
+
+1. **NOT PAINTERLY:** the film is a glossy digital illustration / 3D render — smooth airbrushed stone, the icon like a printed poster in a frame. Ours is oil paint: matte mineral pigment, visible brushwork, craquelure, muted earth palette.
+2. **DIMMER RAMP:** the room fades up in the first ~2 seconds with nothing happening; no event, no step.
+3. **THE SIGN NEVER PERFORMS:** the icon does nothing; instead an orange glow creeps along the frame's bottom edge like it is smoldering — an invented effect that reads as a neon strip.
+4. **CARTOON FLAME:** the vigil lamp is small and dead for six seconds, then erupts into a huge torch flame with a blue gas-flame base. A vigil lamp's flame is small, warm amber, and steady.
+5. **HE ENTERS AFTER THE LIGHT:** the room is already bright when he walks in at ~6s; there is no peak for the reveal to land on.
+6. **THE ZIPPER ROBE:** his habit carries a bright vertical stripe down the front like a zipper or lanyard. He is a monk of Mar Saba: plain dark habit, no stripe.
+7. **THE STARE:** at the settle he turns and stares straight into the camera, wide-eyed and startled. The settle is the frontal icon convention, his gaze on the icon or lowered, never eye contact with the viewer, never a surprised face.
+8. **SCALE:** he stands nearly as tall as the hanging panel; the panel must hang above his hands on the wall, not beside him like a poster next to a man.
+9. **DEAD SETTLE:** the figure freezes and only the oversized flame moves; the settle must live in him (breath, gaze, his hand resting on the frame).
+
+The corrected plate and animation prompts below answer every one of these. Follow them exactly.
+
 ## PLATE PROMPT
 
 _Plate already made and handed to Grok with the chat prompts on Dec 2, 2026: `grok-damascene-plate-20261202.webp`. The plate prompt below is included so this set stands alone._
 
-Painterly devotional oil painting, a still image, vertical 9:16. A monk’s cell at Mar Saba at night: the Hodegetria panel hanging flat on the stone wall, an unlit bronze vigil lamp on a stand at its lower left, a narrow window slit lost in shadow high in the wall, a woven mat on the floor, the doorway in darkness at the side, no man. In the frame stands the sign: the painted Hodegetria icon panel hanging on his cell wall, with one unlit bronze vigil lamp standing before it — the sign of St. John Damascene. Warm darkness; the sign is the only lit thing; deep warm brown-black shadows; matte mineral pigment, visible brushwork, no glossy polish. The saint is NOT in the picture. No people. No text, no letters, no words anywhere.
+Painterly devotional oil painting, a still image, vertical 9:16 — an oil painting, not a render: matte mineral pigment laid in visible brushstrokes, gentle craquelure across the whole surface, muted earth colours, soft painted modeling; the stone, the wood and the gold are all paint, with no glossy, smooth or airbrushed surface anywhere. A monk’s cell at Mar Saba at night: the Hodegetria panel hanging flat and HIGH on the stone wall, large, spanning nearly half the frame’s width, its lower edge well up the wall; ONE small dark bronze vigil lamp on a short stand at the panel’s lower left, unlit; a narrow window slit lost in shadow high in the wall; a woven mat on the floor directly beneath the panel; the doorway in darkness at the side; no man. In the frame stands the sign: the painted Hodegetria icon panel hanging on his cell wall, with one unlit bronze vigil lamp standing before it — the sign of St. John Damascene. Warm darkness; the sign is the only lit thing; deep warm brown-black shadows. The saint is NOT in the picture. No people. No text, no letters, no words anywhere.
 
 ## ANIMATION PROMPT
 
-Animate this painting as one continuous ten-second film, one single unbroken shot, one fixed locked composition from the first frame to the last, the camera never moving, never cutting, never pushing in, and never pulling back: the composition is cropped EXACTLY as this image, the same edges on all four sides from the first frame to the last, the room never seen wider than this image shows it: the hanging panel filling the same large share of the frame the whole film — its wooden frame spanning nearly half the frame's width from the first frame to the last — the lamp at the lower-left staying large in the foreground, the floor showing only as the narrow strip this image shows. The film OPENS IN COMPLETE DARKNESS, the painting hidden in black; this image is the cell exactly as it stands all through the film's first half: a bare stone monk's cell seen close, ONE tall painted panel icon of the Mother of God holding the Christ Child, gold ground, in a plain dark wood frame, hanging by a dark cord from a single plain wooden peg on the back wall at the centre-left, large in the frame; a narrow slit window high on the right wall, only a narrow dark slot in the stone IN SHADOW, its opening filled with dull stone-coloured grey no brighter than the wall around it and NO pale column of light beneath it on the wall at any time; a dark arched doorway in the right wall below it; a woven mat on the stone floor directly beneath the panel; and at the lower-left, standing on the floor stones before the wall beneath the panel, ONE small dark bronze vigil lamp on a short stem stand, its shallow bowl and short wick UNLIT and dark. The icon hangs on the wall for the WHOLE film and is never taken down. There is NO man anywhere in the opening frames, and for the WHOLE FIRST HALF of the film there is no man in the cell at all. The film has five moments, in this order. FIRST, out of the opening blackness the cell simply becomes visible AT THIS IMAGE'S OWN DIM LEVEL and stays there: the light does not grow, does not climb and does not brighten — a soft sourceless gloom at exactly this strength, as if the stones themselves were dimly awake; NO light falls from the window slot onto anything — no blade, no ray, no shaft, no beam, no column and no bright patch anywhere in the cell at any point. The hanging icon's gold stays DULL and dark at this level — the colour of OLD BRONZE, dark ochre, matte and shadowed, NOT bright gold — its painted figures readable but its gold unlit, for gold does not answer grey light; it waits for warm light — and the vigil lamp at the lower-left still UNLIT, a dark shape casting no light. SECOND, the LONGEST stretch of the film: the icon hangs ALONE in that steady gloom, well past the middle of the film — FOR THE WHOLE FIRST HALF OF THE FILM NOTHING CHANGES AT ALL: no flame, no brightening anywhere, the gold stays dark bronze, the level HOLDING STEADY and unchanging, nothing brightening, nothing dimming, the room waiting in stillness — the only life in the stretch is a faint slow stir of light low on the panel's gold, a dim warmth creeping along the gold at the frame's lower edge and going still again; the lamp stays UNLIT AND DARK through almost the whole stretch, its bowl black, its wick dead — and only in the stretch's very last breath does a single pinprick ember appear at its wick, a point of orange no bigger than a spark's head, which casts NO light, lights nothing, and changes nothing — the wick waking, not yet a flame; the icon is a flat painting in every frame, its painted faces calm and motionless, never moving, never blinking; its gold is plain and empty around the figures — the gold at the panel's top corners is bare empty gold, no marks of any kind beside the figures' heads, and the halos are plain empty circles of gold with nothing inside them, no cross in the child's halo, no letters, no inscriptions, no monograms, no hand of silver anywhere on it. THIRD, only when the film is well past its middle, in its final two fifths, THE VIGIL LAMP CATCHES: the pinprick ember at the wick takes — the first instant of the catch — and in the very breath that follows it the lamp's flame FLARES UP tall and bright, all at once — the first great event of the film. All the new light comes from the lamp's flame at the lower-left and from nowhere else: its warm GOLDEN light, the colour of late afternoon sun and not orange firelight. And then the second event follows in the flare's own breath: THE LAMPLIGHT KINDLES THE PANEL'S GOLD IN A TRAVELLING WAKE — the brightness strikes the frame's lower edge first and CLIMBS the panel visibly, the gold ground catching light in a rising wave from the bottom of the panel to its top: first the frame's lower edge and the gold at the panel's foot blaze, then the Mother's robe and her hands emerge lit, then her face, and LAST and brightest the Child's face — the panel waking piece by piece like something alive, until the whole gold ground is the brightest surface in the cell, a sheet of warm light, the stone walls warmed by it, the whole cell stepped in one rising breath from grey gloom to golden brightness, while the grey gloom at the window stays weak and unchanged. The flame catches ONCE: it never goes out, never dies down and rekindles, never splits, and after its flare it burns as ONE tall living flame on the one lamp, swaying gently on its wick; the lamp never moves, never multiplies and never changes its place or size; there is no other flame, no spark, no ember and no point of fire anywhere else in the cell at any time. FOURTH, in that same rising light, at the wake's height, a monk walks in physically out of the dark arched doorway at the right — he walks on his own feet across the whole stone floor toward the woven mat directly beneath the hanging panel, stepping INTO the new lamplight, turning as he walks so that he already faces the viewer SQUARELY when he stops, revealed by the lamp's light at its peak; he never appears, never fades in, never materializes; the light does not dim as he enters and his body does not darken the room. His eyes are open and lifted in every frame from the moment he enters; he never closes his eyes near the end, and the final frame shows his eyes open and lifted at the viewer. He is a man in his late fifties; his hair is BLACK, worn plain with no headcloth, no turban, no hood; his very long full beard is BLACK with grey only at its point at the chin — it never turns white, never silver, never grey through its length, and the lamplight does not bleach it: his dark hair and dark beard stay dark against the lit wall, as black at the end of the film as at his entrance; he wears a plain dark brown-black monastic robe with one NARROW pale embroidered band down the chest, no wider than two fingers, dim thread with a simple stitched border, plain woven cloth, not a stole, not a sash, no crosses and no symbols on it, and NOTHING hangs from his neck — no pendant, no pectoral cross, no cross, no chain, nothing at his breast but the robe's cloth — and a thin still gold ring halo, plain, with no sparkles and no lights on it. He stands in the FOREGROUND of the cell, nearer to the viewer than the back wall, a tall large figure: he comes to stand on the woven mat DIRECTLY beside the hanging icon, his shoulder near its frame, and the final composition is a PORTRAIT in the manner of a painted icon — the man and the panel side by side, BOTH FACING THE VIEWER, together filling the frame, the panel large at the centre-left and the man tall beside it, his head high in the frame; he stands square and frontal, his shoulders level to the picture plane, his body facing the viewer as squarely as the panel itself faces the viewer — we never see his back or his side at the settle — his face fully lit by the lamplight and turned to the viewer the whole time he stands, he does not turn his head to look at the icon; his hand alone reaches sideways and rests gently on the frame's lower edge in veneration; at his touch the icon's painted surface and gold ground warm and glow on its surface only, then ease back fully to still. FIFTH, THE SETTLE, AND IT STAYS ALIVE: he stands frontally beside the hanging icon in the lamp's full golden light, the lamp burning tall at the lower-left, its flame swaying gently and its light BREATHING on the panel's gold, the gold's brightness rising and falling a breath's width with the flame; his shoulders rise and fall slowly with his breathing; only in the film's FINAL SECOND does his head bow a fraction in reverence and lift again, his eyes open and lifted throughout; the lamp's steady burn keeps NEARLY ALL of the flare's light — the room does not fall back, the panel's gold blazes on undimmed, the brightest surface in the room to the last frame, the walls stay warm and lit — and the light HOLDS at its full strength to the very last frame, never dimming back toward the gloom of the first half; the final frames show the icon hanging at its full size with the man standing tall beside it in the bright warm lamplight, alive and breathing, his face lit and turned to the viewer, his gaze lifted and open, and in the final frames his hair is still black and his beard still black with grey only at its point at the chin. Laws: there is exactly ONE icon in the whole film, the same panel, the same size, hanging on the wall in every frame; it is never taken down, never floats, never doubles, never changes. There is exactly ONE lamp, the same lamp, standing unmoved at the lower-left in every frame. His hand that touches the frame is his own, continuous and natural. NOTHING hangs from his neck at any point — no pectoral cross, no pendant, no chain. No turban, no headcloth, no hood, no scroll, no book, no pen, no cross on the wall, no candle, no second flame, no text, no letters, no words, no green anywhere. Soft classical devotional oil painting come alive, gentle painted modeling, matte, warm dark register, silent.
-
----
-
+Animate this painting as one continuous ten-second film, one single unbroken shot, one fixed locked composition from the first frame to the last, the camera never moving, never cutting, never pushing in, and never pulling back: the composition is cropped EXACTLY as this image, the same edges on all four sides from the first frame to the last, the room never seen wider than this image shows it: the hanging panel filling the same large share of the frame the whole film — its wooden frame spanning nearly half the frame's width from the first frame to the last — the lamp at the lower-left staying large in the foreground, the floor showing only as the narrow strip this image shows. The film is a living OIL PAINTING in every frame: matte mineral pigment, visible brushwork, craquelure in the paint, muted earth colours; the stone, the wood, the cloth and the skin are painted, never rendered — no 3D smoothness, no glossy digital illustration, no airbrushed polish anywhere. The film OPENS IN COMPLETE DARKNESS, the painting hidden in black; this image is the cell exactly as it stands all through the film's first half: a bare stone monk's cell seen close, ONE tall painted panel icon of the Mother of God holding the Christ Child, gold ground, in a plain dark wood frame, hanging by a dark cord from a single plain wooden peg HIGH on the back wall at the centre-left, large in the frame, its lower edge well up the wall at about the height of a standing man's upstretched hand; a narrow slit window high on the right wall, only a narrow dark slot in the stone IN SHADOW, its opening filled with dull stone-coloured grey no brighter than the wall around it and NO pale column of light beneath it on the wall at any time; a dark arched doorway in the right wall below it; a woven mat on the stone floor directly beneath the panel; and at the lower-left, standing on the floor stones before the wall beneath the panel, ONE small dark bronze vigil lamp on a short stem stand, its shallow bowl and short wick UNLIT and dark. The icon hangs on the wall for the WHOLE film and is never taken down. There is NO man anywhere in the opening frames, and for the WHOLE FIRST HALF of the film there is no man in the cell at all. The film has five moments, in this order. FIRST, out of the opening blackness the cell simply becomes visible AT THIS IMAGE'S OWN DIM LEVEL and stays there: the light does not grow, does not climb and does not brighten — a soft sourceless gloom at exactly this strength, as if the stones themselves were dimly awake; NO light falls from the window slot onto anything — no blade, no ray, no shaft, no beam, no column and no bright patch anywhere in the cell at any point. The hanging icon's gold stays DULL and dark at this level — the colour of OLD BRONZE, dark ochre, matte and shadowed, NOT bright gold — its painted figures readable but its gold unlit, for gold does not answer grey light; it waits for warm light — and the vigil lamp at the lower-left still UNLIT, a dark shape casting no light. SECOND, the LONGEST stretch of the film: the icon hangs ALONE in that steady gloom, well past the middle of the film — FOR THE WHOLE FIRST HALF OF THE FILM NOTHING CHANGES AT ALL: no flame, no brightening anywhere, the gold stays dark bronze, the level HOLDING STEADY and unchanging, nothing brightening, nothing dimming, the room waiting in stillness — the only life in the stretch is a faint slow breathing INSIDE the panel's gold ground around the painted figures, a dim warmth that swells a breath's width and settles again, always inside the gold and never at the frame: the wooden frame's edges stay dark in every frame of the stretch — no light runs along the frame, no glow lines its borders, nothing smolders on the wood; the lamp stays UNLIT AND DARK through almost the whole stretch, its bowl black, its wick dead — and only in the stretch's very last breath does a single pinprick ember appear at its wick, a point of orange no bigger than a spark's head, which casts NO light, lights nothing, and changes nothing — the wick waking, not yet a flame; the icon is a flat painting in every frame, its painted faces calm and motionless, never moving, never blinking; its gold is plain and empty around the figures — the gold at the panel's top corners is bare empty gold, no marks of any kind beside the figures' heads, and the halos are plain empty circles of gold with nothing inside them, no cross in the child's halo, no letters, no inscriptions, no monograms, no hand of silver anywhere on it. THIRD, only when the film is well past its middle, in its final two fifths, THE VIGIL LAMP CATCHES — SMALL: the pinprick ember at the wick takes and becomes a small steady flame, NO TALLER THAN A THUMB, warm amber, quiet on its wick. It does not flare up, does not tower, does not burn blue, does not erupt; its own light is modest, a small warm pool around the lamp at the lower-left and no more. The catch is the trigger, not the light. THEN THE PANEL WAKES FROM INSIDE ITS OWN GOLD, IN STEPS — the only light events of the film, each a distinct kindling inside the gold with a held breath between steps, never a smooth ramp: FIRST the gold around the Child kindles from within and brightens; THEN the Mother's face, her hands and her robe take the light as the gold around them kindles in its turn; LAST the whole gold ground comes alight at once, the brightest surface in the cell, and the cell's warmth steps up with it, the stone walls warmed by it, while the grey gloom at the window stays weak and unchanged. All the new light lives INSIDE the panel's gold ground: the wooden frame stays dark wood through the whole wake — no light runs along the frame, no glow lines its edges, nothing smolders on the wood, and no orange strip ever appears on the frame's lower edge or anywhere else. The flame catches ONCE: it never goes out, never dies down and rekindles, never splits, never grows; after its catch it burns as ONE small steady flame on the one lamp, swaying gently on its wick, no taller than a thumb to the last frame; the lamp never moves, never multiplies and never changes its place or size; there is no other flame, no spark, no ember and no point of fire anywhere else in the cell at any time. FOURTH, DURING THE WAKE, while its steps are still climbing — as the Mother's face takes the light — a monk walks in physically out of the dark arched doorway at the right: he walks on his own feet across the whole stone floor toward the woven mat directly beneath the hanging panel, stepping into the new light as it builds, and he comes to his place in the very breath the wake's last step completes — he is REVEALED AT THE PEAK, arriving as the light peaks; he never walks into a room already lit, never appears, never fades in, never materializes. He comes to stand on the woven mat directly BENEATH the hanging panel, before it and under it, NOT beside it: the panel hangs high above him, its lower edge at the height of his upturned resting hand, his head reaching only to the panel's lower third — he is clearly the smaller presence in the frame, a man standing under a great icon, never a man standing beside a poster. Turning as he arrives, he faces the viewer squarely and stands frontal, his shoulders level to the picture plane, in the manner of a painted icon — and HIS GAZE IS LOWERED IN PRAYER, resting down toward the panel's foot and his own resting hand: his eyes are open in every frame, and they NEVER meet the camera, never look into the lens, and his face is calm in every frame, never startled, never wide-eyed, never surprised. His hand reaches UP and rests gently on the frame's lower edge in veneration, and it stays resting there; at his touch the icon's painted surface and gold ground warm and glow on its surface only, then ease back fully to still. He is a man in his late fifties; his hair is BLACK, worn plain with no headcloth, no turban, no hood; his very long full beard is BLACK with grey only at its point at the chin — it never turns white, never silver, never grey through its length, and the light does not bleach it: his dark hair and dark beard stay dark against the lit wall, as black at the end of the film as at his entrance; he wears a PLAIN dark brown-black monastic robe of Mar Saba, one unbroken cloth from neck to hem: NO stripe, NO band, NO cord, NO embroidery down its front, nothing pale running down his chest, no zipper line, no lanyard, no modern detail of any kind — and NOTHING hangs from his neck — no pendant, no pectoral cross, no cross, no chain, nothing at his breast but the robe's cloth — and a thin still gold ring halo, plain, with no sparkles and no lights on it. FIFTH, THE SETTLE, AND IT STAYS ALIVE: he stands frontally beneath the hanging icon in the panel's full golden light, his hand still resting on the frame's lower edge, his gaze lowered in prayer and his eyes open; the panel's gold HOLDS at its full brightness to the very last frame, its brightness breathing a breath's width inside the gold, rising and falling softly; the lamp burns small and steady at the lower-left, its thumb-high flame swaying gently, a quiet point of fire, never the room's light and never the largest moving thing in the frame; his shoulders rise and fall slowly with his breathing — the settle's life is in HIM, in his breath, his resting hand and his lowered gaze, not in the flame; only in the film's FINAL SECOND does his head bow a fraction in reverence and lift again, his eyes open throughout; the room does not fall back and the light never dims toward the gloom of the first half; the final frames show the icon hanging high at its full size with the man standing beneath it in the bright warm light, alive and breathing, his face calm and his gaze lowered, his hand on the frame, and in the final frames his hair is still black and his beard still black with grey only at its point at the chin. Laws: there is exactly ONE icon in the whole film, the same panel, the same size, hanging on the wall in every frame; it is never taken down, never floats, never doubles, never changes. There is exactly ONE lamp, the same lamp, standing unmoved at the lower-left in every frame, its flame small, steady and warm amber, never tall, never blue. His hand that touches the frame is his own, continuous and natural, and it stays resting on the frame's lower edge through the settle. NOTHING hangs from his neck at any point — no pectoral cross, no pendant, no chain. No stripe, no band, no cord down the front of his robe. No glow on the frame's edges at any point. His gaze never meets the camera. No turban, no headcloth, no hood, no scroll, no book, no pen, no cross on the wall, no candle, no second flame, no text, no letters, no words, no green anywhere. Soft classical devotional oil painting come alive, gentle painted modeling, matte, warm dark register, silent.
 
 ## MEDALLION PROMPT
 
@@ -8569,6 +10162,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8614,6 +10217,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8668,6 +10281,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. The dark audience hall of the bishop's house in Mexico City, a chair and bare floor where a doubting bishop waited for a sign. In the frame stands the sign: His tilma: the coarse ayate cloak, folded and resting on the hall's chair — the sign of St. Juan Diego. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8720,6 +10343,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8774,6 +10407,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark street in Syracuse in the Advent night, shuttered houses and the road running black toward the harbor. In the frame stands the sign: a plain lit candle — the sign of St. Lucy. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8826,6 +10469,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 
@@ -8880,6 +10533,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. Open ground outside the city wall in darkness, rough earth and scattered rocks where executions were done. In the frame stands the sign: The stones: a small pile of rough stones on the open ground, fallen where they were thrown — the sign of St. Stephen. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8933,6 +10596,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
 
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
+
 ## PLATE PROMPT
 
 Painterly devotional oil painting, a still image, vertical 9:16. A dark upper room after the supper, a long table and the place beside the Master's seat, quiet in the night. In the frame stands the sign: His Gospel: an open book on the supper table, its pages dark in the unlit room — the sign of St. John the Apostle. Warm darkness holds the scene; the sign is the only lit thing, lit as if by its own small warm light; deep warm brown-black shadows; matte mineral pigment, visible brushwork, aged and quiet, no glossy polish. The saint is NOT in the picture — he or she enters later, in the film. No people. No text, no letters, no words anywhere.
@@ -8985,6 +10658,16 @@ These laws govern every entrance film in this set. They are part of this prompt,
 13. **REGISTER.** Soft classical devotional oil painting come alive: matte mineral pigment, gentle painted modeling, visible brushwork, warm dark register. Glossy, smooth, airbrushed AI polish is drift and is banned.
 14. **TRADITION STAYS TRADITION.** Where a saint's sign or its story is tradition, his prompt says so; tradition is never presented as documented fact, in the film or anywhere else.
 15. **THE COUNTS DO NOT SAVE A BORING FILM.** A take that passes every count and fails the recipe is a reject. Before delivering any film, check: the sign's count exact at every beat, nothing airborne, no doubling, the peak at the reveal, the settle alive, the eyes open at the end, no text anywhere.
+
+**ANTI-SLOP — WHAT MAKES A FILM LOOK GENERATED, AND IS BANNED**
+
+16. **PAINTERLY OIL ONLY.** Every frame is an oil painting: matte mineral pigment, visible brushwork, craquelure in the paint, a muted earth palette. Never a 3D render, never a glossy digital illustration, never airbrushed smoothness; stone, cloth and skin are painted, not rendered.
+17. **FLAMES ARE REAL AND SMALL.** A lamp or candle flame stays its true size for the whole film: small, warm amber, steady. It never grows into a torch, never flares into a bonfire, never burns blue like a gas jet, never erupts; the light it casts stays as modest as a real flame's.
+18. **NO INVENTED GLOW.** No glow creeps along edges, no under-lighting, no neon strips, no smoldering borders, no light effect that is not a named event in the sign. Light changes only at the sign's own events, and only in steps.
+19. **HIS GAZE NEVER MEETS THE CAMERA.** The saint never looks into the lens, never stares at the viewer, and his face never wears surprise, alarm or a startled expression. His gaze rests on his sign or is lowered in prayer, calm in every frame, the final frame included.
+20. **HIS DRESS IS EXACTLY AS WRITTEN.** His clothing is precisely what his entry describes: no added stripes, cords, zippers, bands, pendants or modern details of any kind, and nothing appears on him that his entry did not name.
+21. **HE IS REVEALED AT THE PEAK.** The saint enters while the sign's light is still building and arrives as it peaks. He never walks into a room that is already fully lit, and the light never finishes its climb before he comes.
+22. **THE SETTLE LIVES IN HIM.** At the settle the life is in the figure: his breath, his gaze, his hand resting where his prompt places it. A settle whose only motion is a flame fails; any flame at the settle stays small and quiet, never the largest moving thing in the frame.
 
 ## PLATE PROMPT
 

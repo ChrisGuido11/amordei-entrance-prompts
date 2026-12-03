@@ -14,7 +14,7 @@ Every prompt file in `prompts/` opens with a LAWS BLOCK. **Before you generate a
    a. Re-read the LAWS BLOCK at the top of the file.
    b. Generate his **PLATE** from the PLATE PROMPT (a still image). Two saints — St. John Damascene and St. Nicholas — already have their plates made; their files say so, and carry the plate prompt anyway so this repo stands alone.
    c. Generate his **FILM** from the ANIMATION PROMPT, as an **image-to-video** generation starting from the plate you just made.
-   d. Generate his **MEDALLION** from the MEDALLION PROMPT (a square still image). The medallion carries his own emblem at its centre. Where his emblem line says the emblem was *created for AmorDei*, it is our own design, not tradition — generate it exactly as described, and never present it as a traditional emblem.
+   d. Generate his **MEDALLION** from the MEDALLION PROMPT (a square still image). The medallion carries his own emblem at its centre. Generate every medallion WITH the approved medallion examples open in front of you as the visual standard (`references/medallion-example-therese.webp`, `references/medallion-example-anthony.webp`, `references/medallion-example-augustine.webp`) — match their gold, their field, their gems and their finish exactly. The goal is to replicate those medallions 100%: one emblem in gold relief on a hand-painted field, a thick impasto gold ring, painted cabochon gems. If your medallion looks smoother, glossier or more like a product render than the examples, it is wrong — regenerate it. Where his emblem line says the emblem was *created for AmorDei*, it is our own design, not tradition — generate it exactly as described, and never present it as a traditional emblem.
    e. Run the self-check below. If the film fails any line of it, regenerate the film (not the plate) until it passes. If the medallion fails its lines, regenerate the medallion.
    f. Deliver the finished package — plate, film and medallion. Only then move to the next saint on the list.
 
@@ -70,9 +70,15 @@ The medallion:
 
 - [ ] EXACTLY 12 gems in the ring, alternating red and blue, six of each, counted one by one — never two of the same colour side by side.
 - [ ] The emblem at the centre is THIS saint's emblem, exactly as his MEDALLION PROMPT describes it.
-- [ ] No text, letters or words anywhere on the medallion; no portrait, no face.
+- [ ] ONE emblem only — no figures, no faces, no scene, no portrait anywhere on the medallion.
+- [ ] No inner frame, no framed panel, no picture inside the medallion; the emblem sits directly on the painted field.
+- [ ] The ring's gold is IMPASTO — thick, chipped, cracked, worn, every patch different — not smooth, not satiny, not airbrushed.
+- [ ] The field is hand-painted and broken up — broken brushwork, uneven colour — not a smooth gradient, not a flat rendered disc.
+- [ ] The gems are PAINTED cabochons in chunky raised bezels, each stone lit differently — not glossy glass marbles, not plastic, not carrying identical highlight dots.
+- [ ] The relief is crisp — edges and details read sharply — not melted, not waxy, not blurred.
+- [ ] No text, letters or words anywhere on the medallion.
 - [ ] Painterly oil, matte, visible brushwork — not glossy, not airbrushed.
-- [ ] Square, the medallion centred and filling the frame, on the warm dark ground.
+- [ ] Square, the medallion filling the frame, candlelit on near-darkness — not a centred product render on a soft studio gradient.
 
 ## REFERENCES — STUDY THESE FIRST
 

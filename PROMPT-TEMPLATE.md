@@ -50,4 +50,7 @@ One continuous scene, vertical 9:16, silent, about 10 seconds, and it stays a pa
 STEP 4 — THE LOOP
 From the settled ending, make an 8 to 10 second seamless loop: he stays frozen as paint; only the candle flames, the light breathing on the walls, and drifting dust move.
 
+STEP 5 — THE MEDALLION
+Make his medallion. One emblem only, in antique gold relief: [THE MEDALLION EMBLEM, one motif from his story], large and centred, directly on a hand-painted enamel field, deep colour with broken brushwork and uneven tone, never a smooth gradient. The ring around it is thick impasto antique gold, chipped, cracked and worn, never smooth or satiny. Set into the ring are EXACTLY 12 painted cabochon gems, six red and six blue, strictly alternating, each in a chunky raised bezel, each painted stone lit a little differently, never glossy marbles with identical highlight dots. Count the gems before you finish: 12. The relief is crisp, never melted. No figures, no faces, no scenes, no inner frame, no picture inside the picture. The medallion fills the whole square frame, its ring near the edges, on near-darkness, candlelit, like a painted object, never a clean product render. No text anywhere.
+
 Never: [THE COUNT OR FORM ERRORS OF THIS SIGN], a second sign, text or letters anywhere, skin turned to gold, the light dimming at the end, a stare at the camera.

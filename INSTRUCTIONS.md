@@ -8,6 +8,8 @@ Every prompt file in `prompts/` opens with a LAWS BLOCK. **Before you generate a
 
 **Read `METHOD.md` before the laws, at the start of every saint.** It is the working order the laws serve: how Sainty builds a film, step by step — the settled painting painted and approved first, then the film animated from that painting and only from that painting. The laws are the rules; `METHOD.md` is the order of work that keeps them, and a film built out of that order has failed before it begins.
 
+**Every generation follows `PROMPT-TEMPLATE.md`.** It is the consolidated four-step prompt structure (research, paint the settled painting, animate the painting, the loop) that Cris ruled perfect on Dec 3, 2026, on Grok Imagine's Nicholas film, and it is kept for all future generations: fill its placeholders from the saint's own record and keep its wording and order exactly as written.
+
 **THE ARC IS THE LAW; THE STAGING IS THE SAINT'S OWN.** The style of this set is defined by THE THREE STANDARDS in `references/` — the early films: Thérèse, Peter, and Francis de Sales. The laws exist to reproduce what those films do; the whole point of the current laws is to go back to that style. Any clause, here or in a prompt, that would forbid the standards' own manner is void; where a prompt's letter and a standard's example disagree, the standard wins and the letter is read in the standard's sense. What is fixed is the arc — darkness first, the sign alone performing, the light stored and released, the saint revealed at the peak, the settle alive. How the arc is staged is the saint's own.
 
 ## HOW TO WORK THE LIST
